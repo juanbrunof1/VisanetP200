@@ -1,0 +1,9 @@
+[value]
+
+header_title=Purchase
+body_header=Items
+
+list_total_value=$490.00
+total=Total
+
+items=(<({"count": "1", "name": "Harina Integral La Sin Ri", "price": "$95.00"},{"count": "2", "name": "Cafe Capuccino Bracafe L", "price": "$40.00"},{"count": "3", "name": "Cafe Capuccino Bracafe V", "price": "$60.00"},{"count": "30", "name": "Endulzante Bella Union", "price": "$55.00"},{"count": "1", "name": "Pechuga de Pollo", "price": "$240.00"})>)

@@ -1,0 +1,9 @@
+[value]
+input_type=range
+header_title=ADMINISTRACION
+body_header=INGRESE EL VOLUMEN PARA VIDEOS
+timeout=5000
+text_up=SUBIR
+text_down=BAJAR 
+input_field=100
+bttn_visibility=visible

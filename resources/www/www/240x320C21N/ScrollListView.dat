@@ -1,0 +1,4 @@
+[value]
+header_title=TITLE
+header_title_visibility=disabled
+select_items=(<({"text": "opcion1", "num_key": "1", "retcode": "1"}, {"text": "opcion2", "num_key": "2", "retcode": "2"},{"text": "opcion3", "num_key": "3", "retcode": "3"})>)

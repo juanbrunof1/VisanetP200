@@ -1,0 +1,44 @@
+<html>
+   <body>
+      <div id="body" style="visibility: visible; text-align:center;font-size:24px; " >
+         <table cellpadding="1" cellspacing="1" border="0" style="width: 100%;">
+            <tr>
+               <td width="35%"></td>
+               <td width="55%"></td>
+            </tr>
+            <?ifnexist body_show_base_amount <!-- ?>
+            <tr>
+               <td align="left">
+                  AMOUNT :
+               </td>
+               <td align="right">
+                  <?var body_base_amount?>
+               </td>
+            </tr>
+            <?ifnexist body_show_base_amount --> ?>
+            <?ifnexist body_show_tip_amount <!-- ?>
+            <tr>
+               <td align="left">
+                  TIP :
+               </td>
+               <td align="right">
+                  <?var body_tip_amount?>
+               </td>
+            </tr>
+            <?ifnexist body_show_tip_amount --> ?>
+            <tr>
+               <td align="left">
+                  <b>TOTAL :</b>
+               </td>
+               <td align="right">
+                  <b><?var body_total_amount?></b>
+               </td>
+            </tr>
+         </table>
+      </div>
+	  <?ifneq body_show_offline_trx true <!-- ?>		
+	  <div align="center" style="background-color:0x000"><font color="#FFFFFF">OFFLINE TRANSACTION</font></div>
+	  <?ifneq body_show_offline_trx true --> ?>
+	  <br>
+   </body>
+</html>

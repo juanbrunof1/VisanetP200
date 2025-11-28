@@ -1,0 +1,1072 @@
+body {
+    background-color: #F7F7F7; 
+    font-family: Akrobat;
+}
+/*==============================================================================
+    MAIN LAYERS
+==============================================================================*/
+.display_none {height: 0px;
+    font-size: 0px;
+    line-height: 0px;
+    overflow: hidden;}
+
+/*==============================================================================
+    CONTENT
+==============================================================================*/
+div.content {
+    background-color: #F7F7F7;
+    height: 278px;
+    overflow: hidden;
+    width: 240px;
+    padding-top: 10px;
+}
+div.alert {
+    height: 240px;
+    padding: 30px 0px;
+}
+
+/*==============================================================================
+    HEADER
+==============================================================================*/
+div.header {
+    height: 55px;
+    padding: 0px 20px;
+    width: 300px;
+    font-size: 28px;
+    overflow: hidden;
+    text-align: center;
+    color: #fff;
+    line-height: 44px;
+}
+
+button.header {
+    height: 55px;
+    padding: 0px 20px;
+    width: 240px;
+    background-color: #00adee;
+    border: 0px;
+    vertical-align: top;
+}
+button.header:active {background-color: #158fc2;}
+
+div.dots {
+    background-image: url('Images/menu_dark.png');
+    width: 25px;
+    height: 5px;
+    margin-bottom: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+button.header:active div.dots {background-image: url('Images/menu_light.png');}
+
+table.body_text_wrapper {
+    height: 80px;
+    vertical-align: middle;
+    width: 200px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+div.header_title {
+    height: 22px;
+    background-color: #00AEEF;
+    font-size: 22px;
+    text-align: center;
+    line-height: 22px;
+    color: #fff;
+    padding-top: 8px;
+    padding-bottom: 2px;
+}
+div.body_header {
+    font-size: 24px;
+    line-height: 24px;
+    font-family: AkrobatBold;
+    padding-top: 4px;
+    text-align: center;
+    color: #221e1f;
+}
+div.body_message {
+    font-size: 19px;
+    text-align: center;
+    line-height: 19px;
+    padding-top: 5px;
+    color: #221e1f;
+}
+
+div.body_message.right {
+    text-align: right;
+    padding-right: 5px;
+}
+
+div.body_message.left {
+    text-align: left;
+    padding-left: 5px;
+}
+/*==============================================================================
+    ICON
+==============================================================================*/
+
+div.icon_question {
+    background-image: url('Images/icon_question.png');
+    height: 60px;
+    width: 60px;
+    margin: auto;
+}
+
+div.icon_confirm {
+    background-image: url('Images/icon_confirm.png');
+    height: 60px;
+    width: 60px;
+    margin: auto;
+}
+
+
+div.icon_warning {
+    background-image: url('Images/icon_warning.png');
+    height: 60px;
+    width: 60px;
+    margin: auto;
+}
+
+
+div.icon_caution {
+    background-image: url('Images/icon_caution.png');
+    height: 60px;
+    width: 60px;
+    margin: auto;
+}
+
+div.icon_down {
+    background-image: url('Images/down_icon.png');
+    height: 30px;
+    width: 34px;
+    margin: auto;
+}
+
+div.icon_up {
+    background-image: url('Images/up_icon.png');
+    height: 30px;
+    width: 34px;
+    margin: auto;
+}
+
+div.icon_positive {
+    background-image: url('Images/done.png');
+    height: 36px;
+    width: 36px;
+    margin: auto;
+    overflow: hidden;
+}
+
+div.icon_negative {
+    background-image: url('Images/cancel.png');
+    height: 36px;
+    width: 36px;
+    margin: auto;
+    overflow: hidden;}
+
+/*MENU AND SUBMENU ICONS*/
+ div.icon_menu_item {
+    background-image: url('Images/menu_item_backgroud.png');
+    height: 40px;
+    width: 40px;
+    margin: auto;
+}
+
+div.icon_menu_up{
+    background-image: url('Images/up.png');
+    height: 36px;
+    width: 36px;
+    margin: auto;
+    overflow: hidden;
+}
+
+div.icon_menu_down{
+    background-image: url('Images/down.png');
+    height: 36px;
+    width: 36px;
+    margin: auto;
+    overflow: hidden;
+}
+
+
+div.icon_menu_item_batchclear {
+    background-image: url('Images/transactions/short/batchclear_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_batchreview {
+    background-image: url('Images/transactions/short/batchreview_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_batchtotal {
+    background-image: url('Images/transactions/short/batchtotal_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_cashout {
+    background-image: url('Images/transactions/short/cashout_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_deposit {
+    background-image: url('Images/transactions/short/deposit_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_logon {
+    background-image: url('Images/transactions/short/logon_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_null {
+    background-image: url('Images/transactions/short/null_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_name {
+    background-image: url('Images/transactions/short/name.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_purchase {
+    background-image: url('Images/transactions/short/purchase_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_refund {
+    background-image: url('Images/transactions/short/refund_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_reprint {
+    background-image: url('Images/transactions/short/reprints_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_setting {
+    background-image: url('Images/transactions/short/settings_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_settlement {
+    background-image: url('Images/transactions/short/settlement_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_tipadjust {
+    background-image: url('Images/transactions/short/tipadjust_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_avoid {
+    background-image: url('Images/transactions/short/void_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_voucherentry {
+    background-image: url('Images/transactions/short/voucherentry_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_injectkey {
+    background-image: url('Images/transactions/short/injectkey_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_print {
+    background-image: url('Images/transactions/short/print_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_reversal {
+    background-image: url('Images/transactions/short/reversal_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_menu_item_reversalclear {
+    background-image: url('Images/transactions/short/reversalclear_icon.png');
+    height: 31px;
+    width: 31px;
+    margin: 5px;
+}
+
+div.icon_splah_logo{
+    background-image: url('Images/logo.png');
+    width:181px;
+    height:40px;
+}
+
+div.icon_select_true{
+    background-image: url('Images/change_select_true.png');
+    width:22px;
+    height:22px;
+}
+
+div.icon_select_true:active{
+    background-image: url('Images/change_select_null.png');
+    width:22px;
+    height:22px;
+}
+
+div.icon_select_false{
+    background-image: url('Images/change_select_false.png');
+    width:22px;
+    height:22px;
+}
+
+div.icon_select_false:active{
+    background-image: url('Images/change_select_null.png');
+    width:22px;
+    height:22px;
+}
+
+/*==============================================================================
+    REGULAR BUTTON
+==============================================================================*/
+div.bottom_bttns {height: 80px;
+    overflow: hidden;}
+
+button.regular_bttn {
+	border-bottom: 1px solid #eee;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px solid #eee;
+    margin: 0px;
+    padding: 0px;
+    height: 30px;
+    width: 240px;
+    font-size: 19px;
+    line-height: 18px;
+    background-color: #fff;}
+
+button.fltr_bttn {border-bottom: 1px solid #eee;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 1px solid #eee;
+    width: 401px;}
+
+div.regular_bttn_text {padding-left: 20px;}
+div.regular_bttn_num {padding-left: 20px;
+    color: #6c6d6f;}
+div.regular_bttn_text_data {color: #6c6d6f;}
+button.regular_bttn:active {background-color: #eee;}
+button.regular_bttn:disabled {color: #cfd1d2;}
+button.regular_bttn:disabled div.regular_bttn_text_data {color: #cfd1d2;}
+button.regular_bttn:disabled div.regular_bttn_num {color: #cfd1d2;}
+
+/*==============================================================================
+   ALERT VIEW
+==============================================================================*/
+
+div.content_alert {
+    background-color: #F7F7F7;
+    height: 288px;
+    overflow: hidden;
+    width: 100%;
+}
+
+div.header_title.warning {background-color: #F2BE1A;}
+div.header_title.question {background-color: #00AEEF;}
+div.header_title.ok {background-color: #88C540;}
+div.header_title.error {background-color: #E2413A;}
+div.header_title.info {background-color: #B9BABA;}
+div.header_title.default {background-color: #B9BABA;}
+
+div.bottom_wrapper {
+    background-color: #F7F7F7;
+    padding-left:10px;
+    padding-right:10px;
+    padding-top:4px;
+    height: 42px;
+    width:220px;
+    overflow: hidden;
+    position: absolute;
+	right: 0px;
+    top: 268px;
+    }
+
+ button.action_bttn_alert {
+    height: 30px;
+    width: 40px;
+    background-color: #9b9b9b;
+    border: 0;
+    padding: 0px;
+    margin: 0px;
+    color: #fff;
+    text-align: center;
+    border-radius: 4px;
+    font-size:16px;
+    }
+
+button.action_bttn_alert:active {background-color: #4a4a4a;}
+button.action_bttn_alert:disabled {background-color: #E6E8ED;}
+
+button.action_bttn_alert.grey {background-color: #9b9b9b;}
+button.action_bttn_alert.grey:active {background-color: #4a4a4a;}
+button.action_bttn_alert.grey:disabled {background-color: #E6E8ED;}
+
+button.action_bttn_alert.blue {background-color: #00AEEF;}
+button.action_bttn_alert.blue:active {background-color: #1585C2;}
+button.action_bttn_alert.blue:disabled {background-color: #E5F8FF;}
+
+button.action_bttn_alert.green {background-color: #60c777;}
+button.action_bttn_alert.green:active {background-color: #36b050;}
+button.action_bttn_alert.green:disabled {background-color: #c3f9ce;}
+
+button.action_bttn_alert.turquoise {background-color: #2ca8a8;}
+button.action_bttn_alert.turquoise:active {background-color: #007575;}
+button.action_bttn_alert.turquoise:disabled {background-color: #a3efef;}
+
+button.action_bttn_alert.left,button.action_bttn_alert.right {width: 105px;}
+button.action_bttn_alert.left {position: absolute;left: 0px;}
+button.action_bttn_alert.right {position: absolute;right: 0px;}
+
+button.action_bttn_alert.center {width: 220px;position: absolute;right: 0px;}
+
+
+/*==============================================================================
+    MENU ITEM
+==============================================================================*/
+
+div.content_list_view {
+    background-color: #F7F7F7;
+    width: 100%;
+    height: 288px;
+    width: 240px;
+    overflow: hidden;
+    padding-left: 0px;
+    }
+
+button.menu_bttn {
+    height: 47px;
+    width: 240;
+    text-align: center;
+    vertical-align: middle;
+    background-color: transparent;
+    color: #221e1f;
+    font-size: 19px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    border-bottom: 3px solid #F2F2F2;
+    padding: 0px;
+    }
+
+
+table.menu_table {
+    border: 0px;
+    padding:0px;}
+
+td.menu_td 			{ background-color: #FFFFFF;}
+td.menu_td :active 	{ background-color: #FAFAFA;}
+
+div.helper_line_deprecated {height: 20px;
+    width: 100%;
+    background-image: linear-gradient(to right, #404F6A 0%, #000000 10%, #000000 90%, #404F6A 100%);}
+	
+div.menu_text_item {
+    padding-left: 10px;
+    color: #221e1f;
+    font-size: 19px;
+    vertical-align: middle;
+    text-align: left;
+    background-color: transparent;
+    width: 140px;
+    font-family: AkrobatBold;
+}
+
+div.menu_nav_bttn_wrapper {
+    background-color: #F7F7F7;
+    padding-left:10px;
+    padding-right:10px;
+    padding-top:4px;
+    height: 47px;
+    width:220px;
+    overflow: hidden;
+    position: relative;
+    }
+
+button.menu_nav_bttn {
+    height: 47px;
+    width: 100%;
+    text-align: center;
+    vertical-align: middle;
+    color: #221e1f;
+    font-size: 19px;
+    border-top: 0px solid #F2F2F2;
+    border-left: 0px;
+    border-right: 0px;
+    border-bottom: 0px solid #F2F2F2;
+    padding: 0px;
+    }
+button.menu_nav_bttn {background-color: #9b9b9b;}
+button.menu_nav_bttn:active {background-color: #4a4a4a;}
+button.menu_nav_bttn:disabled {background-color: #E6E8ED;}
+
+button.menu_nav_bttn.up			{ border-right: 2px solid #F7F7F7;}
+button.menu_nav_bttn.down		{ border-left: 2px solid #F7F7F7;}
+
+
+div.content_nav_bttn {
+    background-color: #F7F7F7;
+    width: 100%;
+    height: 47px;
+    width: 240px;
+    overflow: hidden;
+    padding-left: 0px;
+}
+
+/*==============================================================================
+    SIGN BUTTONS
+==============================================================================*/
+
+div.sign_card_wrapper {height: 215px;
+    vertical-align: middle;
+    width: 240px;
+    text-align: center;
+    margin: 0px auto;
+	background-color: #FFFFFF;
+	border-radius: 3px;
+	padding-bottom:10px;
+
+}
+	
+
+/*==============================================================================
+    STATUS BAR
+==============================================================================*/
+.status_wrapper {width: 240px;
+    height: 25px;
+    background-color: #000;
+    overflow: hidden;}
+div.status_date_time,
+span.status_date_time,
+td.bettery_percent{color: #fff;
+    font-size: 11px;
+    line-height: 11px;
+    padding-top: 7px;}
+span.small_time {font-size: 9px;}
+.status_wrapper div.img {padding-top: 7px;}
+
+/*==============================================================================
+    SCROLL LIST VIEW
+==============================================================================*/
+div.content_scroll_list_view {
+    background-color: #F7F7F7;
+    width: 240px;
+    height: 245px;
+    overflow: hidden;
+    padding-left: 0px;
+}
+
+div.scroll_list_view_nav_bttn_wrapper {
+    background-color: #F7F7F7;
+    padding-left: 0px;
+    padding-right:0px;
+    padding-top:0px;
+    height: 40px;
+    width: 100%;
+    overflow: hidden;
+}
+
+div.menu_text_scroll_item {
+    padding-left: 20px;
+    color: #221e1f;
+    font-size: 20px;
+    vertical-align: middle;
+    text-align: left;
+    font-family: AkrobatBold;
+    background-color: transparent;
+    width: 220px;
+}
+
+div.menu_value_scroll_item {
+    padding-left: 20px;
+    color: #221e1f;
+    font-size: 20px;
+    vertical-align: middle;
+    text-align: left;
+    background-color: transparent;
+    width: 230px;
+}
+div.menu_value_scroll_item_bin {
+    padding-left: 0px;
+    color: #221e1f;
+    font-size: 12px;
+    vertical-align: middle;
+    text-align: center;
+    background-color: transparent;
+    width: 55px;
+}
+
+div.menu_separator_scroll_item {
+    vertical-align: middle;
+    background-image: url('Images/separator.png');
+    width:7px;
+    height:24px;
+}
+
+button.action_bttn_alert.west,button.action_bttn_alert.east, button.action_bttn_alert.center_west, button.action_bttn_alert.center_east {width: 100px;}
+
+button.action_bttn_alert.doble{width: 75px;}
+
+div.delete_bin{
+	background-image: url('Images/trash.png');
+    height: 36px;
+    width: 36px;
+    margin: auto;
+	overflow: hidden;
+	background-repeat: no-repeat;
+}
+
+div.add_bin{
+	background-image: url('Images/add.png');
+    height: 36px;
+    width: 36px;
+    margin: auto;
+	overflow: hidden;
+	background-repeat: no-repeat;
+}
+
+div.save_bin{
+	background-image: url('Images/save.png');
+    height: 36px;
+    width: 36px;
+    margin: auto;
+	overflow: hidden;
+	background-repeat: no-repeat;
+}
+
+/*==============================================================================
+   PRESENT CARD VIEW
+==============================================================================*/
+div.content_card {background-color: #F7F7F7;
+    height: 245px;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 5px;
+    }
+
+div.card_wrapper {height: 180px;
+    vertical-align: middle;
+    width: 240px;
+    text-align: center;
+    margin: 0px auto;
+    background-color: #FFFFFF;
+    border-radius: 3px;}
+
+table.card_text_wrapper {height: 50px;
+    vertical-align: middle;
+    width: 220px;
+    text-align: center;
+    margin: 0px auto;}
+
+
+div.ctls_card_table_ {
+    padding: 10px 0px 10px 0px;
+    width: 100%;
+    overflow: hidden;
+    }
+div.ctls_card_table_disabled {
+    height: 0px;
+    margin-top: 32px;
+    overflow: hidden;
+    }
+
+div.content_led_card {
+    height: 38px;
+    vertical-align: middle;
+    text-align: center;
+    margin: 0px auto;
+    background-color: #F7F7F7;
+}
+
+div.content_led_card_2_rows {
+    height: 62px;
+    vertical-align: middle;
+    text-align: center;
+    margin: 0px auto;
+    background-color: #F7F7F7;
+}
+
+table.leds {
+    background-color: #F7F7F7;
+}
+table.leds td{
+    padding: 0px 20px;
+}
+div.led {
+    width: 20px; height: 12px;
+    margin-top: 5px;
+    background-color: #e5e6e7;
+    border-radius: 3px;
+}
+div.led_on {
+    background-color: #87c43f;
+}
+
+.schemes_card_table {
+    width: 100%;
+    background-color: #F7F7F7;
+    height: 45px;
+	position: absolute;
+	right: 0px;
+    top: 268px;
+    }
+
+/*==============================================================================
+    SPLASH VIEW
+==============================================================================*/
+
+div.boot_logo{
+    padding-top:101px;
+}
+
+div.boot_down{
+    padding-top:33px;
+    padding-left:17px;
+    padding-right:17px;
+}
+
+div.boot_progress{
+    height:15px;
+    background-color:#00AEEF;
+}
+
+div.rectangle_progressbar{
+    width:206px;
+    height:15px;
+    background-color:#D8D8D8;
+}
+
+div.boot_message {
+    font-size: 19px;
+    text-align: center;
+    line-height: 19px;
+    padding-top: 30px;
+    color: #221e1f;
+}
+
+
+/*==============================================================================
+    IDLE VIEW
+==============================================================================*/
+div.idle_title {
+    height: 22px;
+    font-size: 22px;
+    text-align: center;
+    line-height: 22px;
+    color: #fff;
+    padding-top: 8px;
+    padding-bottom: 2px;
+    margin: auto;
+    overflow: hidden;
+    background-color: #2A282B;
+}
+
+div.idle_content {
+    background-color: #F7F7F7;
+    height: 288px;
+    overflow: hidden;
+    width: 100%;
+}
+
+/*==============================================================================
+    INPUT VIEW
+==============================================================================*/
+.input{
+ width:100%;
+ border-bottom:0px;
+ border-top:0px;
+ border-left:0px;
+ border-right:0px;
+ text-align: center;
+ color:#221E1F;
+ font-size: 23px;
+}
+
+.input_back{
+ height:20px;
+ width:30px;
+ background-image: url('Images/alert_back.png');
+ border-bottom:0px;
+ border-top:0px;
+ border-left:0px;
+ border-right:0px;
+ color:#F2BE1A;
+}
+
+/*==============================================================================
+    SELECT INPUT VIEW
+==============================================================================*/
+
+table.card_select_wrapper {
+    height: 45px;
+    vertical-align: middle;
+    width: 220px;  /*350 Total*/
+    text-align: center;
+    margin: 0px auto;
+    }
+
+div.action_bttn_select {
+    height: 40px;
+    width:  100%;
+    background-color: #9b9b9b;
+    border: 0px;
+    padding: 0px;
+    margin: 0px;
+    color: #fff;
+    text-align: center;
+    border-radius: 4px;
+    font-size:27px;
+}
+
+button.true_option_select, button.true_option_select.disabled{
+    background-color: #00AEEF;
+    height: 40px;
+    width:  100%;
+    padding: 0px;
+    margin: 0px;
+    color: #221e1f;
+    text-align: center;
+    font-size:21px;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border:0;
+}
+button.true_option_select:active {
+    background-color: #1585C2;
+    color: #fff;
+}
+
+button.true_option_select.disabled {
+    background-color: #1585C2;
+    color: #fff;
+}
+
+button.false_option_select, button.false_option_select.disabled{
+   background-color: #2ca8a8;
+    height: 40px;
+    width:  100%;
+    padding: 0px;
+    margin: 0px;
+    color: #221e1f;
+    text-align: center;
+    font-size:21px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border:0;
+}
+button.false_option_select:active {
+    background-color: #007575;
+    color: #fff;;
+}
+
+button.false_option_select.disabled {
+    background-color: #007575;
+    color: #fff;
+}
+
+/*==============================================================================
+    SCROLL LIST VIEW
+==============================================================================*/
+div.menu_value_item {padding-left: 10px;
+    color: #221e1f;
+    font-size: 17px;
+    vertical-align: middle;
+    text-align: left;
+    background-color: transparent;
+    width: 140px;
+}
+
+/*==============================================================================
+    RANGE INPUT VIEW
+==============================================================================*/
+
+div.icon_range_up{
+    background-image: url('Images/range_up.png');
+    width:22px;
+    height:22px;
+}
+
+div.icon_range_up:active{
+    background-image: url('Images/change_select_null.png');
+    width:22px;
+    height:22px;
+}
+
+div.icon_range_down{
+    background-image: url('Images/range_down.png');
+    width:22px;
+    height:22px;
+}
+
+div.icon_range_down:active{
+    background-image: url('Images/change_select_null.png');
+    width:24px;
+    height:24px;
+}
+
+button.range_message{
+    background-color: #FFFFFF;
+    height: 40px;
+    width:  100%;
+    padding: 0px;
+    margin: 0px;
+    color: #221e1f;
+    text-align: center;
+    font-size:27px;
+    border:0;
+}
+
+/*==============================================================================
+    PURCHASE 
+==============================================================================*/
+
+div.purchase_card {background-color: #F7F7F7;
+    /*height: 245px;*/
+    overflow: hidden;
+    width: 100%;
+	padding-top: 5px;
+	}
+	
+div.purchase_wrapper {height: 250px;
+    vertical-align: middle;
+    width: 240px;
+    text-align: center;
+    margin: 0px auto;
+	background-color: #FFFFFF;
+	border-radius: 3px;}
+
+div.purchase_wrapper_header { font-size:24px;
+    text-align: center;
+    line-height: 24px;
+    padding-top: 5px;
+    color: #221e1f;}
+	
+.table_div{
+height:218px;
+overflow:hidden;
+width:240px;
+}
+
+.list_td_div{
+ padding-top:0px;
+ padding-bottom:0px;
+ font-size:22px;
+ line-height:22px;
+ text-align: left;
+ padding-left:4px;
+} 
+
+.list_td_div.id1 { color: #000000;}
+.list_td_div.id2 { color: #FF8C00;}
+.list_td_div.id3 { color: #FF0000;}
+.list_td_div.id4 { color: #1ACEF6;}
+.list_td_div.id5 { color: #FF0000;}
+
+.list_td_name{
+ width:112px; 
+ height:16px;
+ font-size:16px;
+ line-height:18px;
+ text-align: left;	
+ padding-left:0px;
+ display:inline-block;
+ font-family: AkrobatBold;
+}
+
+
+.list_td_price{
+ width:114px; 
+ height:16px;
+ font-size:16px;
+ line-height:18px;
+ text-align: right;
+ display:inline-block;
+ font-family: AkrobatBold;
+}
+
+.list_td_description{
+ font-size:15px;
+ line-height:15px;
+ text-align: left;
+ font-family: Akrobat;
+ padding-left:6px;
+} 
+
+.display_none {
+ height: 0px;
+ font-size: 0px;
+ line-height: 0px;
+ overflow: hidden;
+}
+
+.list_total_div{
+ border-top:3px solid #000;
+ width:240px;
+ font-family: AkrobatBold;
+}
+
+.list_total{
+ width:70px;
+ height:22px;
+ font-size:22px;
+ line-height:25px;
+ display:inline-block;
+ text-align: left;
+ padding-left:6px;
+}
+
+.list_total_value{
+ width:156px;
+ height:22px;
+ font-size:22px;
+ line-height:25px;
+ text-align:right; 
+ display:inline-block;
+}
+

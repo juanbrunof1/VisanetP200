@@ -1,0 +1,13 @@
+[value]
+disabled_back_bttn=disabled
+input_type=number
+header_title=Venta
+body_header=Entre Los 4 Digitos
+input_placeholder=default
+input_allowed_chars="0123456789"
+timeout=5000
+input_maxlength=16
+input_mask=*
+input_precision=0
+ret_code_cancel=-1
+ret_code_enter=0

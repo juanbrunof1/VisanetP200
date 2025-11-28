@@ -1,0 +1,10 @@
+[value]
+img_path=../../
+header_title=Header Title
+body_title=Body Header
+body_message=Body Message
+bttn_prev_page_enability=enabled
+bttn_next_page_enability=enabled
+ret_code_cancel=-1
+ret_code_enter=0
+select_items=(<({"text": "HOST", "num_key": "1", "value":"0.0.0.0" , "type":"number" }, {"text": "DHCP", "num_key": "2", "value":"Cierto", "type":"integer" }, {"text": "PORT", "num_key": "3", "value":"5432", "type":"integer" },{"text": "MEDIA", "num_key": "4", "value":"Si", "type":"integer" },{"text": "DURATION", "num_key": "5", "value":"1000", "type":"integer" },{"text": "ENABLED", "num_key": "6", "value":"1", "type":"integer" })>)

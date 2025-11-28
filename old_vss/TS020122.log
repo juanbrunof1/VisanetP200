@@ -1,0 +1,17 @@
+VeriShield Security Script Tool version 4.0 - PSVSSv40 - 11/10/2004
+    Copyright (c) 2001-2004, VeriFone, Inc.
+
+
+TS020122.vss - 0 error(s).
+
+Tool Identifier (Max Op Code Version Used): PSVSSv2
+Tool Version: 4.0
+Script Identifier: 00h
+Script Name: TS020122
+Number of Macros: 223 (DFh)
+Macro Code Size: 1641 (669h) bytes
+Total number of blocks: 255 (FFh) of which 2 (2h) can be
+  loaded using the default key loading functions.
+Number of pre-loaded blocks: 0 (0h)
+
+Execution ended normally.

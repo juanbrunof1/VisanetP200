@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <body>
+
+        <!--HEADER-->
+        <div class="header_title question"><?var header_title?></div>
+
+       <!--CONTENT-->
+        <div class="content_alert">
+            <div class="alert">
+                <center>
+                    <img src="Images/alert_<?var icon?>.png" height="60px" alt="" />
+                </center>
+                 <table cellpadding="0" cellspacing="0"
+                    border="0"
+                    class="body_text_wrapper">
+                    <tr>
+                        <td>
+                            <div class="body_header"><?var body_header ?></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="body_message"><?var body_message ?></div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+		<!--BOTTOM CONTROLS-->
+		<div class="bottom_wrapper">
+			<div style="height: 80px;">
+				<button class="action_bttn_alert left gray"
+                style="visibility: <?var bttn_visibility?>;"
+				accesskey="&#27;"
+				action="return <?var ret_code_no ?>">
+				    <!-- <div>CANCELAR</div> -->
+                    <div class="icon_negative"></div>
+				</button><!--
+				--><button class="action_bttn_alert right green"
+                style="visibility: <?var bttn_visibility?>;" 
+				accesskey="&#13;"
+				action="return <?var ret_code_yes ?>">
+				    <!-- <div>ACEPTAR</div> -->
+                    <div class="icon_positive"></div>
+				</button>
+			</div>
+		</div>
+
+        <!--HIDDEN BUTTONS-->
+        <input type="idletimeout" value="<?var view_timeout?>ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">
+    </body>
+</html>

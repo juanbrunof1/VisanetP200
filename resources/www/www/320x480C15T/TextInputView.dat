@@ -1,0 +1,11 @@
+[value]
+disabled_back_bttn=disabled
+input_type=password
+header_title=ADMINISTRACION
+body_header=INGRESE LA NUEVA CONTRASENNA
+input_placeholder=default
+input_allowed_chars="0123456789"
+timeout=5000
+input_maxlength=16
+input_mask=
+input_precision=0

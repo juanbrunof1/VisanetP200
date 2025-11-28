@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <body>    
+		<!--HEADER-->
+        <div class="header_title" ><?var header_title?></div>  
+        
+		<!--LEDS-->
+		<div class="content_led_card_2_rows">
+			<div class="ctls_card_table_<?var ctls_enability ?>">
+				<table cellpadding="0"
+								   cellspacing="0"
+								   border="0"
+								   align="center"
+								   class="leds">
+					<tr>
+						<td>
+							<div class="body_header"><?var body_header ?></div>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	
+        <!--CONTENT-->
+        <div class="content_card">
+
+            <div class="card_wrapper">
+                <center>
+                    <table cellpadding="0"
+                               cellspacing="0"
+                               border="0"
+                               align="center"
+                               style="width: 1px; height: 105px;">
+                            <tr>
+                                    <td align="center">
+                                        <div style="padding: 25px 30px;"><img src="Images/input/<?var input_type ?>.png" /></div>
+                                    </td>
+                                                                          
+                            </tr>
+                        </table>
+                </center>
+                
+                <table cellpadding="0" cellspacing="0"
+                    border="0"
+                    class="card_text_wrapper" style="padding:10px">
+                    <tr>
+						<td style="width:0px;">
+						</td>
+						<td>
+							<!--INPUT-->
+							<input type="<?var input_type ?>"
+								name="input_field"
+							   size="<?var input_size ?>"
+							   maxlength="<?var input_maxlength ?>"
+							   allowed_chars="<?var input_allowed_chars ?>"
+							   precision="<?var input_precision ?>"
+							   mask="<?var input_mask ?>"
+								accesskey="&#13;"
+								action="return <?var ret_code_enter ?>"
+								class="input"
+								placeholder="<?var input_placeholder ?>"
+								value="<?var input_field ?>"
+								prefix="<?var input_prefix ?> "
+							/>
+						</td>
+
+                        <td style="vertical-align:bottom;padding-bottom:4px;width:30px;">
+							<button class="input_back"></button>
+						</td>
+                    </tr>
+					<tr>
+                        <td style="border-top:3px solid #C8C8C9;width: 100%;" colspan="3">
+							
+						</td>
+                    </tr>
+                </table>
+                
+            </div>
+            
+        </div>
+
+
+        <!--HIDDEN BUTTONS-->
+        <input type="idletimeout" value="<?var input_timeout?>" style="visibility:hidden" action="return <?var ret_code_timeout?>">       
+	<button style="visibility:hidden" accesskey="&#27;" action="return <?var ret_code_cancel ?>"/>
+	<button style="visibility:hidden" accesskey="&#13;" action="return <?var ret_code_enter ?>"/>
+
+        
+    </body>
+</html>

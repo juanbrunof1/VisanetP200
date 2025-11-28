@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+   <body>
+	  <div class="header"><?var msgPIN?></div>
+      <!-- CONTENT -->
+      <div class="content">
+         <!--TEXT-->
+         <div style="height: 2px;"></div>
+         <div class="body_header"><?var msgAmount?></div>
+         <div style="height: 0px;"></div>
+         <table width=100%>
+            <tr >
+               <td width="30%" valign="top" align="center"><img src="<?var img_path?>Images/password.png"></td>
+               <td>               
+				<input 	type='pin' name='pin' action='return 0'
+                class="big_input" style="width: 90px; align: center; height: 18px; margin-right: 0px; padding: 0px; font-size: 14px;"							
+				minlength='<?var minPinLen?>' maxlength ='<?var maxPinLen?>'/>
+               </td>
+            <tr>
+         </table>
+      </div>
+      <!--HELPERS-->
+      <!--To hide all helpers, please add "display_none" class to "helpers" class-->
+      <!--Also please comment <td width="1px;"><div class="helper_line"></div></td> line if needed -->
+      <div class="helpers">
+         <table cellpadding="0"
+            cellspacing="0"
+            border="0"
+            style="height: 100%;">
+            <tr>
+               <!--Negative icon with text. to hide it, please add "display_none" class to "helper_block" class-->
+               <td valign="top" width="1px">
+                  <div class="helper_block">
+                     <table cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        style="height: 100%; width: 100%;">
+                        <tr>
+                           <td valign="top" align="left"><img src="<?var img_path?>Images/cancel.png"></td>
+                        </tr>
+                     </table>
+                  </div>
+               </td>
+               <td>
+                  <div class="helper_block"></div>
+               </td>
+               <td>
+                  <div class="helper_block"></div>
+               </td>
+               <!--Positive icon with text. to hide it, please add "display_none" class to "helper_block" class-->
+               <td valign="top" width="1px">
+                  <div class="helper_block">
+                     <table cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        style="height: 100%; width: 100%;">
+                        <tr>
+                           <td valign="top" align="left"><img src="<?var img_path?>Images/enter.png"></td>
+                        </tr>
+                     </table>
+                  </div>
+               </td>
+            </tr>
+         </table>
+      </div>
+      <!--HIDDEN BUTTONS-->
+      <button accesskey="&#27;" style="visibility: hidden;" action="return <?var ret_code_cancel?>"></button>
+      <button accesskey="&#13;" style="visibility: hidden;" action="return <?var ret_code_enter?>"></button>
+      <input type="idletimeout" value="30000ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">        
+   </body>
+</html>

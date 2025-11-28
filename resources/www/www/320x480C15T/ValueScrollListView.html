@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <body> 
+        
+        <!--HEADER-->
+        <div class="header_title"><?var header_title?></div>
+		
+		<div class="content_scroll_list_view"><!--START [content]-->
+            <table cellpadding="0"
+                   cellspacing="0"
+                   class="menu_table"
+				   style="width: 100%;">
+				<!--BUTTONS-->
+				<?foreach select_items ||
+                (tr)
+                    (td align="center" valign="middle" class="menu_td")
+                        (button class="menu_bttn" accesskey="[num_key]" action="return [retcode]")
+                            (table cellpadding="0"
+                                   cellspacing="0"
+                                   border="0")
+                                (tr)
+                                    (td align="center" valign="middle")
+                                        (div class="icon_menu_item")
+                                            (div class="icon_menu_item_[icon]" style="z-index:1")(/div)
+                                        (/div)
+                                    (/td)
+                                    (td align="left" valign="middle")
+                                          (table cellpadding="0"
+                                             cellspacing="0"
+                                             border="0")
+                                        (tr)(td)(div class="menu_text_scroll_item")[text](/div)(/td)(/tr)
+                                        (tr)(td)(div class="menu_value_scroll_item")[value](/div)(/td)(/tr)
+
+                                       (/table)
+                                    (/td)
+                                    (td align="center" valign="middle")
+                                        (img src="Images/numbers/[num_key].png")(/img)
+                                    (/td)
+                                (/tr)
+                            (/table)
+                        (/button)
+                    (/td)
+                (/tr)
+                (tr)
+                    (td align="center" valign="middle" colspan="3")
+                        (div class="helper_line")(/div)
+                    (/td)
+                (/tr)
+                | ?>
+            </table>
+        </div><!--END [content]-->
+
+         <!--BOTTOM CONTROLS-->
+		<div class="scroll_list_view_nav_bttn_wrapper">
+             <table cellpadding="0"
+                   cellspacing="0"
+                   border="0"
+				   style="width: 100%;">
+                   <tr>
+                       <!--td align="center" valign="middle">
+                                       <button class="action_bttn_alert east gray"
+                                        style="visibility: <?var bttn_visibility?>;"
+                        				accesskey="&#27;"
+                        				action="return <?var ret_code_cancel ?>">
+                        			        <div>CANCELAR</div>
+                        				</button>
+                       </td-->
+                       <td align="center" valign="middle">
+                                      <button class="action_bttn_alert doble turquoise"
+                    					<?var bttn_prev_page_enability ?>
+                    			        accesskey="&#138;"
+                    			        action="return <?var bttn_up_retcode ?>">
+                    				    <!-- <div>ANT</div> -->
+                                        <div class="menu_nav_up_icon"></div>
+                    				</button>
+                       </td>
+                       <td align="center" valign="middle">
+                            <button class="action_bttn_alert doble turquoise"
+                                <?var bttn_next_page_enability ?>
+                                accesskey="&#139;"
+                                action="return <?var bttn_down_retcode ?>">
+                                <!-- <div>SIG</div> -->
+                                <div class="menu_nav_down_icon"></div>
+                            </button>
+                       </td>
+                       <!--td align="center" valign="middle">
+                          <button class="action_bttn_alert east blue"
+                            style="visibility: <?var bttn_visibility?>;"
+            				accesskey="&#13;"
+            				action="return <?var ret_code_enter ?>">
+            				    <div>ACEPTAR</div> 
+            				</button>
+                       </td-->
+                   </tr>
+             </table>
+
+
+
+		</div>
+
+        <!--HIDDEN BUTTONS-->
+        <button style="visibility:hidden" accesskey="&#27;" action="return <?var ret_code_cancel?>"/>
+        <button style="visibility:hidden" accesskey="&#13;" action="return <?var ret_code_enter ?>"/>
+    
+    </body>
+</html>

@@ -1,0 +1,30 @@
+<svg width="216.49" height="216.49" xmlns="http://www.w3.org/2000/svg">
+ <g>
+  <title>background</title>
+  <rect x="-1" y="-1" width="218.49" height="218.49" id="canvas_background" fill="none"/>
+ </g>
+
+ <g>
+  <title>Layer 1</title>
+  <g id="svg_2" opacity="0.4">
+   <circle cx="108.245" cy="109.245" r="103.245003" fill="#000000" id="svg_3"/>
+   <path d="m108.244,6l0,0l0,206.489l0,0c57.021,0 103.246,-46.224 103.246,-103.244c-0.001,-57.021 -46.225,-103.245 -103.246,-103.245z" fill="#000000" id="svg_4"/>
+   <circle id="svg_5" fill="#000000" r="103.245003" cy="109.245" cx="108.245"/>
+  </g>
+  <g id="svg_13"/>
+  <g id="svg_14"/>
+  <g id="svg_15"/>
+  <g id="svg_16"/>
+  <g id="svg_17"/>
+  <g id="svg_18"/>
+  <g id="svg_19"/>
+  <g id="svg_20"/>
+  <g id="svg_21"/>
+  <g id="svg_22"/>
+  <g id="svg_23"/>
+  <g id="svg_24"/>
+  <g id="svg_25"/>
+  <g id="svg_26"/>
+  <g id="svg_27"/>
+ </g>
+</svg>

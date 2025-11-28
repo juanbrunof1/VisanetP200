@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <body>        
+        
+        <!--HEADER-->
+        <div class="header_title" ><?var header_title?></div>  
+        
+		<!--LEDS-->
+		<div class="content_led_card">
+			<div class="ctls_card_table_<?var ctls_enability ?>">
+				<table cellpadding="0"
+								   cellspacing="0"
+								   border="0"
+								   align="center"
+								   class="leds">
+					<tr>
+						<td>
+							<div class="body_header_signature"><?var body_header ?></div>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+		
+		 <!--CONTENT-->
+        <div class="content_card">
+            
+            <div class="sign_card_wrapper">
+                <center>
+                    <table cellpadding="0"
+                               cellspacing="0"
+                               border="0"
+                               align="center"
+                               style="width: 95%; height: 80%;border-bottom:3px solid #C8C8C9;">
+                            <tr style="height: 100%;">
+                                    <td align="center" style="width: 65%;">
+                                        <input type="signature" output="png" name="signature" linewidth="4" style="border:0;height:100%;width:100%;background-color:transparent">
+                                    </td>
+									<td style="vertical-align:bottom;padding-bottom:8px;">
+										<!--<button class="sign_back"
+												accesskey="&#8;" 
+												action="return <?var ret_code_clean ?>">
+										</button>-->
+										<button class="input_back"></button>
+									</td>
+                            </tr>
+							
+                        </table>
+                </center>
+                
+            </div>
+            
+        </div>		
+        
+        <!--BOTTOM CONTROLS-->
+		<div class="bottom_wrapper">
+			<div style="height: 80px;">
+				<button class="action_bttn_alert left gray"
+                style="visibility: <?var bttn_visibility?>;"
+				accesskey="&#27;"
+				action="return <?var ret_code_cancel ?>">
+				    <!-- <div>CANCELAR</div> -->
+                    <div class="icon_negative"></div>
+				</button><!--
+				--><button class="action_bttn_alert right green"
+                style="visibility: <?var bttn_visibility?>;" 
+				accesskey="&#13;"
+				action="return <?var ret_code_enter ?>">
+				    <!-- <div>ACEPTAR</div> -->
+                    <div class="icon_positive"></div>
+				</button>
+			</div>
+		</div>
+        <!--HIDDEN BUTTONS-->
+        <input type="idletimeout" value="60000ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">
+    </body>
+</html>

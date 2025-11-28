@@ -1,0 +1,5 @@
+[value]
+body_base_amount=$ 123.45
+body_tip_amount=$  13.00
+body_total_amount=$ 136.45
+body_show_offline_trx=true

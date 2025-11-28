@@ -1,0 +1,7 @@
+EMV_CTLS_FLOW_GLOB_CASHBACK_SUPPORT_0 bandera para activar CashBack
+ 
+ 
+CON ESTA VARIABLE HABILITAMOS  CIERTAS CARACTERISTICAS DE LA APLICACION
+EMV_CTLS_INIT_OPT_NEW_CFG_INTF
+#define EMV_CTLS_INIT_OPT_NEW_CFG_INTF   0x00020000
+Use new enhanced scheme specific config interface for application data. 

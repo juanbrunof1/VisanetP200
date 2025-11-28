@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+    <body>    
+		<!--HEADER-->
+        <div class="header_title" align="center"><?var header_title?></div>  
+        
+		<!--LEDS-->
+		<div class="content_led_card">
+			<div class="ctls_card_table_<?var ctls_enability ?>">
+				<table cellpadding="0"
+								   cellspacing="0"
+								   border="0"
+								   align="left"
+								   class="leds">
+					<tr>
+						<td>
+							<div class="body_header"><?var body_header ?></div>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	
+        <!--CONTENT-->
+        <div class="content_card">
+            
+            <div class="card_wrapper">
+                
+                
+                <table cellpadding="0" cellspacing="0" 
+                    border="0"
+                    class="card_text_wrapper" style="padding:15px">
+                    <tr>
+						<td style="width:120px;">
+						BIN BAJO:
+						</td>
+						<td>
+							 <!--INPUT-->
+							<input type="<?var input_type ?>"
+								name="input_field"
+							   size="<?var input_size ?>"
+							   maxlength="<?var input_maxlength ?>"
+							   allowed_chars="<?var input_allowed_chars ?>"
+							   precision="<?var input_precision ?>"
+							   mask="<?var input_mask ?>"
+								accesskey="&#13;"
+								action="return <?var ret_code_enter ?>"
+							   autosize
+							   nocaret
+								class="sign_input"
+								placeholder="<?var input_placeholder ?>"
+								value="<?var input_field ?>"
+								prefix="<?var input_prefix ?> " <?var var_readonly ?>
+							/>
+						</td>
+							
+                        <td style="vertical-align:bottom;padding-bottom:8px;width:37px;">
+							<button nofocus action="call input_field.sendkey(8)" class="sign_back"></button>
+						</td>
+                    </tr>
+					<tr>
+                        <td style="border-top:6px solid #C8C8C9;width: 100%;" colspan="3">
+							
+						</td>
+                    </tr>
+<tr>
+						<td style="width:120px;">
+						BIN ALTO:
+						</td>
+						<td>
+							 <!--INPUT-->
+							<input type="<?var input_type ?>"
+								name="input_field2"
+							   size="<?var input_size ?>"
+							   maxlength="<?var input_maxlength ?>"
+							   allowed_chars="<?var input_allowed_chars ?>"
+							   precision="<?var input_precision ?>"
+							   mask="<?var input_mask ?>"
+								accesskey="&#13;"
+								action="return <?var ret_code_enter ?>"
+							   autosize
+							   nocaret
+								class="sign_input"
+								placeholder="<?var input_placeholder ?>"
+								value="<?var input_field2 ?>"
+								prefix="<?var input_prefix ?> " <?var var_readonly ?>
+							/>
+						</td>
+							
+                        <td style="vertical-align:bottom;padding-bottom:8px;width:37px;">
+							<button nofocus action="call input_field2.sendkey(8)" class="sign_back"></button>
+						</td>
+                    </tr>
+					<tr>
+                        <td style="border-top:6px solid #C8C8C9;width: 100%;" colspan="3">
+							
+						</td>
+                    </tr>
+<tr>
+						<td style="width:120px;">
+						EMISOR:
+						</td>
+						<td>
+							 <!--INPUT-->
+							<input type="text"
+								name="input_field3"
+								mask="<?var input_mask2 ?>"
+								size="<?var input_size2 ?>"
+							    maxlength="<?var input_size2 ?>"
+								class="sign_input"
+								value="<?var input_field3 ?>" 
+								<?var var_readonly ?>
+							/>
+						</td>
+							
+                        <td style="vertical-align:bottom;padding-bottom:8px;width:37px;">
+							<button nofocus action="call input_field3.sendkey(8)" class="sign_back"></button>
+						</td>
+                    </tr>
+					<tr>
+                        <td style="border-top:6px solid #C8C8C9;width: 100%;" colspan="3">
+							
+						</td>
+                    </tr>
+                </table>
+                
+            </div>
+            
+        </div>
+                
+        <!--BOTTOM CONTROLS
+		<div class="bottom_wrapper">
+			<div style="height: 80px;">
+				<button class="action_bttn_alert left gray"
+				accesskey="&#27;" 
+				action="return <?var ret_code_cancel ?>">
+				<div class="negative_bttn_inner_text">CANCELAR</div>
+				</button>
+				<button class="action_bttn_alert left gray" 
+				action="">
+				<div class="negative_bttn_inner_text">ELIMINAR</div>
+				</button>
+				<button class="action_bttn_alert right blue"
+				action="">
+				<div class="positive_bttn_inner_text">AGREGAR</div>
+				</button>
+				<button class="action_bttn_alert right blue"
+				accesskey="&#13;"
+				action="return <?var ret_code_enter ?>">
+				<div class="positive_bttn_inner_text">ACEPTAR</div>
+				</button>
+			</div>
+		</div>-->
+		
+		<div class="scroll_list_view_nav_bttn_wrapper">
+             <table cellpadding="0"
+                   cellspacing="0"
+                   border="0"
+				   style="width: 100%;">
+                   <tr>
+                       <td align="center" valign="middle">
+                                       <button class="action_bttn_alert east gray"
+                        				accesskey="&#27;" 
+										action="return <?var ret_code_cancel ?>">
+                        			        <div>CANCELAR</div>
+                        				</button>
+                       </td>           
+                       
+                       <td align="center" valign="middle">
+                          <button class="action_bttn_alert east blue"
+				accesskey="&#13;"
+				action="return <?var ret_code_enter ?>" <?var var_disablebutton2 ?>>
+				<div>ACEPTAR</div>
+            				</button>
+                       </td>
+                   </tr>
+             </table>
+
+
+
+		</div>
+        
+        <!--HIDDEN BUTTONS-->
+        <input type="idletimeout" value="<?var input_timeout?>" style="visibility:hidden" action="return <?var ret_code_timeout?>">       
+        
+
+        
+    </body>
+</html>

@@ -1,0 +1,32 @@
+<html>
+	<body>
+	
+	<!--HEADER-->
+        <div class="header_title" ><?var header_title?></div>        
+		<div class="content"><!--START [content]-->
+		<table border="1" style="height:80%;width:100%">
+			<tr><td>Firma</td>
+			</tr>
+			<tr><td style="height:80%;width:80%">
+			<input type="signature" output="png" name="signature" linewidth="4" style="height:100%;width:100%;background-color:white">
+			</td></tr>			
+		</table>		
+	 </div><!--END [content]-->	
+	 
+	  <div style="height: 10%;width:100%">
+            <button class="action_bttn negative_bttn" 
+                accesskey="&#27;" 
+                action="return <?var ret_code_cancel ?>">
+                <div class="negative_icon"></div>
+            </button><!--
+            --><button class="action_bttn right_action_bttn positive_bttn"
+                accesskey="&#13;"
+                action="return 0">
+                <div class="positive_icon"></div>
+            </button>
+        </div> 
+	 
+	 <!--CANCEL ACTION-->
+        <button accesskey="&#27;" style="visibility: hidden;" action="return <?var bttn_cancel_retcode ?>"></button>
+	</body>
+</html>

@@ -1,0 +1,11 @@
+[value]
+img_path=../../
+icon=yes_no
+header_title=Venta
+body_header=Transacción Aprobada ½ª ¡¿
+body_message=
+negative_or_positive=positive
+negative_or_positive_text=Ok
+bttn_right_style=yellow
+bttn_right_text=Ok
+bttn_visibility=visible

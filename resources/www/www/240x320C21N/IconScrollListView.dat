@@ -1,0 +1,7 @@
+[value]
+img_path=../../
+header_title=Menu Principal
+body_header=Body Title
+bttn_prev_page_enability=enabled
+bttn_next_page_enability=enabled
+select_items=(<({"text": "VENTA", "num_key": "1", "retcode": "1", "icon":"purchase"}, {"text": "DEVOLUCION", "num_key": "2", "retcode": "2", "icon":"refund"}, {"text": "ANULACION", "num_key": "3", "retcode": "3", "icon":"avoid"}, {"text": "RETIRO", "num_key": "4", "retcode": "4", "icon":"cashout"}, {"text": "REVERSO", "num_key": "5", "retcode": "5", "icon":"reversal"}, {"text": "CONFIGURACION", "num_key": "6", "retcode": "6", "icon":"setting"})>)

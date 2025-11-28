@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+    <body>    
+		<!--HEADER-->
+        <div class="header_title" ><?var header_title?></div>  
+        
+		<!--LEDS-->
+		<div class="content_led_card_2_rows">
+			<div class="ctls_card_table_<?var ctls_enability ?>">
+				<table cellpadding="0"
+								   cellspacing="0"
+								   border="0"
+								   align="center"
+								   class="leds">
+					<tr>
+						<td>
+							<div class="body_header"><?var body_header ?></div>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	
+        <!--CONTENT-->
+        <div class="content_card">
+            
+            <div class="card_wrapper">
+                <center>
+                    <table cellpadding="0"
+                               cellspacing="0"
+                               border="0"
+                               align="center"
+                               style="width: 1px; height: 105px;">
+                            <tr>
+                                    <td align="center">
+                                        <div style="padding: 25px 30px;"><img src="Images/input/<?var input_type ?>.png" /></div>
+                                    </td>
+
+                            </tr>
+                        </table>
+                </center>
+
+                <table cellpadding="0" cellspacing="0"
+                    border="0"
+                    class="card_select_wrapper" style="padding-top:5px">
+                    <tr>
+						<td style="width:4px;">
+						</td>
+						<td>
+                            <div class="action_bttn_select">
+                                 <table cellpadding="0" cellspacing="0"
+                                        border="0"
+                                        style="width: 100%; height: 100%;">
+                                    <tr>
+										<td align="center" style="width: 38%;">
+                                            <button class="true_option_select" accesskey="1" action="return -4">
+                                                <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; height: 100%;">
+                                                  <tr>
+                                                    <td align="center" style="width: 48px;"><div class="icon_range_down"></div> </td>
+                                                    <td align="center"><?var text_down?></td>
+                                                  </tr>
+                                                </table>
+                                            </button>
+                                        </td>
+										<td align="center" style="width: 24%;">
+											<button class="range_message">
+                                                <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; height: 100%;">
+                                                  <tr>
+                                                    <td align="center"><?var input_field?></td>
+                                                  </tr>
+                                                </table>
+                                            </button>
+										</td>
+                                        <td align="center" style="width:38%;">
+                                            <button class="false_option_select" accesskey="2" action="return -5">
+                                                <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; height: 100%;">
+                                                  <tr>
+                                                    <td align="center"><?var text_up?></td>												
+                                                    <td align="center" style="width: 48px;"><div class="icon_range_up"></div> </td>
+                                                  </tr>
+                                                </table>
+                                            </button>
+                                        </td>
+										
+                                    </tr>
+                                 </table>
+                            </div>
+						</td>
+
+                        <td style="width:4px;">
+						</td>
+                    </tr>
+                </table>
+                
+            </div>
+            
+        </div>
+                        
+        <!--HIDDEN BUTTONS-->
+        <input type="idletimeout" value="<?var input_timeout?>ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">       
+	<button style="visibility:hidden" accesskey="&#27;" action="return <?var ret_code_cancel ?>"/>
+	<button style="visibility:hidden" accesskey="&#13;" action="return <?var ret_code_enter ?>"/>
+        
+    </body>
+</html>

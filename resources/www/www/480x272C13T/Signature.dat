@@ -1,0 +1,27 @@
+[value]
+
+header_title=Venta
+body_header=Escriba Su Firma
+
+bttn_left_disabled=enabled
+; possible values
+; bttn_left_disabled=disabled
+; bttn_left_disabled=enabled
+
+bttn_right_disabled=enabled
+; possible values
+; bttn_right_disabled=disabled
+; bttn_right_disabled=enabled
+
+bttn_left_style=grey
+; possible values
+; bttn_left_style=grey
+; bttn_left_style=blue
+
+bttn_right_style=blue
+; possible values
+; bttn_right_style=grey
+; bttn_right_style=blue
+
+bttn_left_text=Cancel
+bttn_right_text=Ok

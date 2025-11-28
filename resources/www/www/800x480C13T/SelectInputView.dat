@@ -1,0 +1,12 @@
+[value]
+input_type=select
+header_title=Venta
+body_header=Seleccione 
+timeout=5000
+text_select_true=HABILITAR
+text_select_false=DESHABILITAR 
+enable_select_true=disabled
+enable_select_false=
+bttn_visibility=visible
+ret_code_cancel=-1
+ret_code_enter=0

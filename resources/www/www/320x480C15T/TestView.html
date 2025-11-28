@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <body>    
+		<!--HEADER-->
+        <div class="header_title" ><?var header_title?></div>  
+        
+		<!--LEDS-->
+		<div class="content_led_card">
+			<div class="ctls_card_table_<?var ctls_enability ?>">
+				<table cellpadding="0"
+								   cellspacing="0"
+								   border="0"
+								   align="center"
+								   class="leds">
+					<tr>
+						<td>
+							<div class="body_header"><?var body_header ?></div>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	
+        <!--CONTENT-->
+        <div class="content_card">
+            
+            <div class="purchase_wrapper">
+                         
+                <table cellpadding="0" cellspacing="0" 
+                    border="0"
+                    class="card_text_wrapper">
+                    <tr>
+						<td>
+							<div class="table_div">                                           
+											<?foreach items ||  	 
+									 
+											   (div class="list_td_div")   		   
+											   (div class="list_td_first")[count](/div)
+											   (div class="list_td_second")[name](/div)
+											   (div class="list_td_third")[price](/div)                   
+											   (/div)
+										   
+									  | ?>                           
+ 
+							</div>  
+						</td>
+                    </tr>
+					<tr>
+                        <td style="border-top:3px solid #C8C8C9;width: 100%;">
+							 <!--Botton list result -->
+						 <div class="list_total_div">                  
+							 <div class="list_total"><?var total?></div>             
+							 <div class="list_total_value"><?var list_total_value?></div>
+						 </div>     
+						</td>
+                    </tr>
+                </table>
+                
+            </div>
+            
+        </div>
+                
+        <!--BOTTOM CONTROLS-->
+		<div class="bottom_wrapper">
+			<div style="height: 80px;">
+				<button class="action_bttn_alert left gray"
+				accesskey="&#27;" 
+				action="return <?var ret_code_cancel ?>">
+				<div class="negative_bttn_inner_text">CANCELAR</div>
+				</button><!--
+				--><button class="action_bttn_alert right blue"
+				accesskey="&#13;"
+				action="return <?var ret_code_enter ?>">
+				<div class="positive_bttn_inner_text">ACEPTAR</div>
+				</button>
+			</div>
+		</div>
+        
+        <!--HIDDEN BUTTONS-->
+        <input type="idletimeout" value="10000ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">       
+        
+
+        
+    </body>
+</html>

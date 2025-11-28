@@ -1,0 +1,19 @@
+<svg width="216.49" height="216.49" xmlns="http://www.w3.org/2000/svg">
+ <g>
+  <title>background</title>
+  <rect fill="none" id="canvas_background" height="218.49" width="218.49" y="-1" x="-1"/>
+ </g>
+ <defs>
+  <filter id="svg_4_blur">
+   <feGaussianBlur stdDeviation="2"/>
+  </filter>
+ </defs>
+ <g>
+  <title>Layer 1</title>
+  <g opacity="0.35" id="svg_4" filter="url(#svg_4_blur)">
+   <circle id="svg_1" fill="#000000" r="103.245" cy="111.745" cx="108.245"/>
+  </g>
+  <circle id="svg_3" fill="#3366FF" r="103.245" cy="104.245" cx="107.245"/>
+  <path d="m107.244,1l0,0l0,206.489l0,0c57.021,0 103.246,-46.224 103.246,-103.244c-0.001,-57.021 -46.225,-103.245 -103.246,-103.245z" fill="#4D79FF" id="svg_4"/>
+ </g>
+</svg>

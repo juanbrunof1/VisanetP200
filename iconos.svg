@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg2985"
+   version="1.1"
+   inkscape:version="0.48.5 r10040"
+   width="23"
+   height="23"
+   sodipodi:docname="iconos.svg">
+  <metadata
+     id="metadata2991">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs2989">
+    <filter
+       inkscape:label="Soft colors"
+       inkscape:menu="Color"
+       inkscape:menu-tooltip="Adds a colorizable edges glow inside objects and pictures"
+       x="0"
+       y="0"
+       width="1"
+       height="1"
+       color-interpolation-filters="sRGB"
+       id="filter3045">
+      <feColorMatrix
+         values="1"
+         in="SourceGraphic"
+         type="saturate"
+         result="result2"
+         id="feColorMatrix3047" />
+      <feFlood
+         flood-color="rgb(254,102,0)"
+         flood-opacity="1"
+         result="result1"
+         id="feFlood3049" />
+      <feBlend
+         in2="result2"
+         mode="multiply"
+         in="result1"
+         result="result3"
+         id="feBlend3051" />
+      <feComposite
+         operator="in"
+         k2="1"
+         result="fbSourceGraphic"
+         in2="SourceGraphic"
+         id="feComposite3053" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix3055" />
+      <feColorMatrix
+         id="feColorMatrix3057"
+         type="saturate"
+         values="1"
+         result="result91"
+         in="fbSourceGraphic" />
+      <feComposite
+         id="feComposite3059"
+         in2="result91"
+         result="result15"
+         operator="arithmetic"
+         k2="0.4"
+         k1="0.3"
+         k3="0.3" />
+      <feGaussianBlur
+         id="feGaussianBlur3061"
+         in="result15"
+         result="result8"
+         stdDeviation="5" />
+      <feComposite
+         id="feComposite3063"
+         in2="result8"
+         operator="in"
+         result="result13" />
+      <feComposite
+         id="feComposite3065"
+         in2="result13"
+         k3="0.3"
+         k1="0.3"
+         k2="0.4"
+         operator="arithmetic"
+         in="result15"
+         result="result6" />
+      <feFlood
+         id="feFlood3067"
+         flood-color="rgb(128,172,0)"
+         flood-opacity="1"
+         in="result6"
+         result="result10" />
+      <feBlend
+         id="feBlend3069"
+         in2="result10"
+         result="result12"
+         in="result6"
+         mode="darken" />
+      <feBlend
+         id="feBlend3071"
+         in2="result6"
+         result="result14"
+         mode="screen" />
+      <feComposite
+         id="feComposite3073"
+         in2="fbSourceGraphic"
+         in="result14"
+         operator="in"
+         result="result2" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     pagecolor="#ff00c0"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1600"
+     inkscape:window-height="825"
+     id="namedview2987"
+     showgrid="true"
+     inkscape:zoom="18.845773"
+     inkscape:cx="55.41896"
+     inkscape:cy="13.25236"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2985"
+     inkscape:snap-bbox="true"
+     showguides="false"
+     inkscape:snap-global="false">
+    <inkscape:grid
+       type="xygrid"
+       id="grid3079"
+       empspacing="1"
+       visible="true"
+       enabled="true"
+       snapvisiblegridlinesonly="true"
+       spacingx="1px"
+       spacingy="1px" />
+  </sodipodi:namedview>
+  <rect
+     style="color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+     id="rect3077"
+     width="23"
+     height="23"
+     x="0"
+     y="0"
+     inkscape:export-filename="C:\desarrollo\myADKApp\resources\www\www\320x240C24N\Images\up_active.png"
+     inkscape:export-xdpi="90"
+     inkscape:export-ydpi="90" />
+  <path
+     style="fill:#000000;stroke:#ffffff"
+     d="m -16.75109,21.909005 c -0.358559,-0.123893 -0.546912,-0.290429 -0.741615,-0.655717 l -0.09099,-0.170696 -0.01043,-3.826032 -0.01043,-3.82603 -0.77252,-0.01236 c -0.755547,-0.01208 -0.777273,-0.01468 -0.988714,-0.118514 -0.392508,-0.192753 -0.636189,-0.55691 -0.672109,-1.004395 -0.02559,-0.318796 0.06366,-0.588637 0.296835,-0.897521 0.233706,-0.30958 8.513175,-8.5770981 8.745644,-8.7330198 0.470604,-0.3156447 0.984263,-0.3152391 1.451329,0.00114 0.09453,0.064028 0.792817,0.7334725 1.551755,1.487647 l 1.379886,1.3712263 0.01657,-0.4898304 c 0.01483,-0.4384395 0.02734,-0.5107353 0.119181,-0.6890678 0.129549,-0.2515518 0.317179,-0.439974 0.571754,-0.5741732 l 0.199235,-0.1050267 0.935726,0 0.935725,0 0.199236,0.1050267 c 0.264867,0.1396243 0.457281,0.3383828 0.579141,0.5982385 l 0.100059,0.2133633 0.0107,2.3097707 0.0107,2.3097693 1.042581,1.0512031 c 0.57342,0.578162 1.09568304,1.129586 1.16058504,1.225386 0.447598,0.660686 0.223396,1.518573 -0.48212204,1.844794 -0.158382,0.07323 -0.256033,0.0829 -0.949232,0.09399 l -0.772689,0.01236 -0.01026,3.806932 -0.01026,3.806933 -0.100059,0.213363 c -0.127183,0.271208 -0.331999,0.476023 -0.603206,0.603208 l -0.213364,0.100058 -1.975639,0.01085 -1.975639,0.01085 -0.0104,-3.219057 -0.0104,-3.219056 -0.09457,-0.190964 C -7.991109,15.248623 -8.102828,15.093532 -8.187353,15.009006 -8.271873,14.924486 -8.42697,14.812767 -8.532,14.760753 l -0.190964,-0.09457 -1.546812,0 -1.546811,0 -0.190965,0.09457 c -0.243472,0.120574 -0.472325,0.349427 -0.5929,0.592901 l -0.09457,0.190964 -0.01039,3.21775 -0.01039,3.21775 -1.918351,-0.0012 c -1.744899,-0.0011 -1.936309,-0.0074 -2.11696,-0.06987 z"
+     id="path3075"
+     inkscape:connector-curvature="0" />
+  <path
+     style="color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.13518429;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+     d="m 3.2958219,18.807447 16.1345761,0 L 11.36311,6.3884048 z"
+     id="rect3081"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cccc" />
+  <rect
+     inkscape:export-ydpi="90"
+     inkscape:export-xdpi="90"
+     inkscape:export-filename="C:\desarrollo\myADKApp\resources\www\www\800x480C13T\Images\down_icon.png"
+     y="0"
+     x="46"
+     height="14"
+     width="14"
+     id="rect3004"
+     style="color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+  <path
+     sodipodi:nodetypes="cccc"
+     inkscape:connector-curvature="0"
+     id="path3006"
+     d="m 47.880994,3.2151959 10.210534,0 -5.105267,7.8592121 z"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:0.71838498;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+     inkscape:export-filename="C:\desarrollo\myADKApp\resources\www\www\800x480C13T\Images\down_icon.png"
+     inkscape:export-xdpi="90"
+     inkscape:export-ydpi="90" />
+</svg>

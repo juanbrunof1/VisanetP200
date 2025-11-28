@@ -1,0 +1,24 @@
+<html>
+   <body>
+      <div id="footer" style="visibility: visible; text-align:center;font-size:18px; " >
+         <?ifneq footer_show_signature true <!-- ?>					   				   
+         <br>
+         <br>
+         <br>		 
+         <p>SIGN:  	x......................................</p>
+         <br>
+         <?ifneq footer_show_signature true --> ?>	
+         <p><?var footer_cardholder_name?></p>
+         <br>		   
+         <p><?var footer_msg1?></p>
+         <p><?var footer_msg2?></p>
+         <p><?var footer_msg3?></p>
+         <p><?var footer_msg4?></p>
+         <p><?var footer_msg5?></p>
+         <p><?var footer_msg6?></p>
+         <br>		   
+         <p><b><?var footer_copy_description?></b></p>		
+         <br>				  
+      </div>
+   </body>
+</html>

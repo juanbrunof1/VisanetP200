@@ -1,0 +1,10 @@
+[value]
+header_title=Venta
+body_header=Monto: Q 999,999.99
+body_message=Inserte,Deslice o Presente Tarjeta
+select_card_technology=(<({"key": "manual"},{"key": "tap"},{"key": "swipe"},{"key": "chip"})>)
+select_ctls_schemes=(<({"key": "Eftpos"},{"key": "Mastercard"}, {"key": "Visa"})>)
+card_tap_xpos=272
+card_tap_ypos=166
+ctls_led_on=
+ctls_enability=enabled

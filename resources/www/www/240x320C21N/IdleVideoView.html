@@ -1,0 +1,19 @@
+<html >
+<body>
+<!--HEADER TITLE-->
+<div class="idle_title"><?var header_title?></div>
+
+<!--CONTENT-->
+<div class="idle_content">
+    <video width="240px" height="288px" style=";margin-left:auto;margin-right:auto" autoplay loop>
+        <source src="<?var video_src?>"/>
+        <!--VIDEO NOT FOUND-->
+        <img src="Images/video_not_found.png"  width="240px" height="288px"" alt="" />
+    </video>
+</div>
+<!--HIDDEN ACTIONS-->
+<input type="videoend" style="visibility:hidden" action="return 13">
+<input type="timeout" value="-1" style="visibility:hidden" action="return 0">
+<button accesskey='7+5+3' style="visibility:hidden"	action="return 753"></button>
+</body>
+</html>

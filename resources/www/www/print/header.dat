@@ -1,0 +1,14 @@
+[value]
+header_logo=logo.png
+header_date=10/08/2016
+header_time=14:23
+header_issuer=VISA
+header_merchant_name=MI COMERCIO
+header_address=DIRECCION 1234
+header_tid=87654321
+header_mid=123456789012345
+header_pan=4507********1234
+header_exp_date=12/2018
+header_trx_type=SALE
+header_receipt_nbr=9999
+header_batch_nbr=999999

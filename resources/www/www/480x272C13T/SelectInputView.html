@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <body>    
+		<!--HEADER-->
+        <div class="header_title" ><?var header_title?></div>  
+        
+		<!--LEDS-->
+		<div class="content_led_card">
+			<div class="ctls_card_table_<?var ctls_enability ?>">
+				<table cellpadding="0"
+								   cellspacing="0"
+								   border="0"
+								   align="center"
+								   class="leds">
+					<tr>
+						<td>
+							<div class="body_header"><?var body_header ?></div>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	
+        <!--CONTENT-->
+        <div class="content_card">
+            
+            <div class="card_wrapper">
+                <center>
+                    <table cellpadding="0"
+                               cellspacing="0"
+                               border="0"
+                               align="center"
+                               style="width: 1px; height: 150px;">
+                            <tr>
+                                    <td align="center">
+                                        <div style="padding: 0px 30px;"><img src="Images/input/<?var input_type ?>.png" /></div>
+                                    </td>
+
+                            </tr>
+                        </table>
+                </center>
+
+                <table cellpadding="0" cellspacing="0"
+                    border="0"
+                    class="card_select_wrapper" style="padding-top:5px">
+                    <tr>
+						<td style="width:64px;">
+						</td>
+						<td>
+                            <div class="action_bttn_select" accesskey="1" action="return 2">
+                                 <table cellpadding="0" cellspacing="0"
+                                        border="0"
+                                        style="width: 100%; height: 100%;">
+                                    <tr>
+                                        <td align="center" style="width: 50%;">
+                                            <button class="true_option_select <?var enable_select_true?>" accesskey="<?ifneq enable_select_true disabled 1?>" action="return <?ifneq enable_select_true disabled 1?>">
+                                                <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; height: 100%;">
+                                                  <tr>
+                                                    <td align="center" style="width: 48px;"><div class="<?ifneq enable_select_true disabled icon_select_true?>"></div> </td>
+                                                    <td align="center"><?var text_select_true?></td>
+                                                  </tr>
+                                                </table>
+                                            </button>
+                                        </td>
+                                        <td align="center" style="width: 50%;">
+                                            <button class="false_option_select <?var enable_select_false?>" accesskey="<?ifneq enable_select_false disabled 1?>" action="return <?ifneq enable_select_false disabled 2?>">
+                                                <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; height: 100%;">
+                                                  <tr>
+                                                    <td align="center"><?var text_select_false?></td>												
+                                                    <td align="center" style="width: 48px;"><div class="<?ifneq enable_select_false disabled icon_select_false?>"></div> </td>
+
+                                                  </tr>
+                                                </table>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                 </table>
+                            </div>
+						</td>
+
+                        <td style="width:64px;">
+						</td>
+                    </tr>
+                </table>
+                
+            </div>
+            
+        </div>
+                
+        <!--BOTTOM CONTROLS-->
+		<div class="bottom_wrapper">
+			<div style="height: 80px;">
+				<button class="action_bttn_alert left gray"
+                style="visibility: <?var bttn_visibility?>;"
+				accesskey="&#27;"
+				action="return <?var ret_code_cancel ?>">
+				    <div>CANCELAR</div>
+				</button><!--
+				--><button class="action_bttn_alert right blue"
+                style="visibility: <?var bttn_visibility?>;"
+				accesskey="&#13;"
+				action="return <?var ret_code_enter ?>">
+				    <div>ACEPTAR</div>
+				</button>
+			</div>
+		</div>
+        
+        <!--HIDDEN BUTTONS-->
+        <input type="idletimeout" value="<?var input_timeout?>" style="visibility:hidden" action="return <?var ret_code_timeout?>">       
+
+        
+    </body>
+</html>

@@ -1,0 +1,13 @@
+[value]
+off_text=OFF
+on_text=ON
+num_key=2
+ret_code=2
+press_key=1
+disabled_back_bttn=disabled
+header_title=Header Title
+input_placeholder=Placeholder
+body_header=Body Header
+body_message=Body Message
+bttn_positive=Enter
+bttn_negative=Cancel

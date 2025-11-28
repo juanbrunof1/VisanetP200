@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <body>    
+		<!--HEADER-->
+        <div class="header_title" ><?var extra?></div>  
+        
+		<!--LEDS-->
+		<div class="content_led_card">
+			<div class="ctls_card_table_">
+				<table cellpadding="0"
+								   cellspacing="0"
+								   border="0"
+								   align="center"
+								   class="leds">
+					<tr>
+						<td>
+							<div class="body_header"><?var extra2 ?></div>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	
+        <!--CONTENT-->
+        <div class="content_card">
+            
+            <div class="card_wrapper">
+                <center>
+                    <table cellpadding="0"
+                               cellspacing="0"
+                               border="0"
+                               align="center"
+                               style="width: 1px; height: 150px;">
+                            <tr>
+                                    <td align="center">
+                                        <div style="padding: 0px 30px;"><img src="Images/input/pin.png" /></div>
+                                    </td>
+                                                                          
+                            </tr>
+                        </table>
+                </center>
+                
+                <table cellpadding="0" cellspacing="0" 
+                    border="0"
+                    class="card_text_wrapper" style="padding:15px">
+                    <tr>
+						<td style="width:37px;">
+						</td>
+						<td>
+							<input 	class="sign_input"
+									type='pin' 
+									name='pin' 
+									action='return 0' 
+									minlength='<?var minPinLen?>' 
+									maxlength='<?var maxPinLen?>'
+									nocaret							
+							/>
+						</td>
+							
+                       <!-- <td style="vertical-align:bottom;padding-bottom:8px;width:37px;">
+							<button class="sign_back"></button>
+						</td>-->
+                    </tr>
+					<tr>
+                        <td style="border-top:3px solid #C8C8C9;width: 100%;" colspan="3">
+							
+						</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+             
+				
+		<!--BOTTOM CONTROLS
+		<div class="bottom_wrapper">
+			<div style="height: 80px;">
+				<button class="action_bttn_alert left gray"
+				accesskey="&#27;" 
+				action="return 1002">
+				<div class="negative_bttn_inner_text">CANCELAR</div>
+				</button>
+				<button class="action_bttn_alert right blue"
+				accesskey="&#13;"
+				action="return 1003">
+				<div class="positive_bttn_inner_text">ACEPTAR</div>
+				</button>		
+			</div>
+		</div>-->
+		
+        <!--HIDDEN BUTTONS-->
+        <input type="idletimeout" value="10000ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">       
+        
+		
+		
+		   <!--<button class="blue"
+				nofocus pinkey="&#27;">
+				<div class="positive_bttn_inner_text">CANCEL</div>
+			</button>
+			<button class="blue"
+				nofocus pinkey="&#13;">
+				<div class="positive_bttn_inner_text">SUBMIT</div>
+			</button>-->
+		
+        
+    </body>
+</html>

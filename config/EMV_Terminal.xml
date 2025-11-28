@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no" ?>
+<TerminalData>
+  <TermTyp>22</TermTyp>
+  <CountryCodeTerm>0320</CountryCodeTerm>
+  <TermCap>E0B0D8</TermCap>
+  <TermAddCap>F000F0A001</TermAddCap>
+  <TermIdent>3232323232323232</TermIdent>
+  <CurrencyTrans>0188</CurrencyTrans>
+  <ExpTrans>02</ExpTrans>
+  <SuppLang>0102000000000000000000000000000000000000</SuppLang>
+  <IFD_SerialNumber>12345678</IFD_SerialNumber>
+  <KernelVersion>L27.00l</KernelVersion>
+  <FrameworkVersion>3.30.0</FrameworkVersion>
+</TerminalData>

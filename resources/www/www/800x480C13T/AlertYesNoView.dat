@@ -1,0 +1,8 @@
+[value]
+img_path=../../
+header_title=Título
+body_header=Información De La Operación
+body_message=Detalle del Mensaje
+icon_title=attention
+bttn_positive=Yes
+bttn_negative=No

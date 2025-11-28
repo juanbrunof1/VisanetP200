@@ -1,0 +1,5 @@
+[value]
+bttn_prev_page_enability=disabled
+bttn_next_page_enability=disabled
+header_title=TITLE
+select_items=(<({"text": "SALES Ñ", "num_key": "1", "retcode": "1"}, {"text": "VOID", "num_key": "2", "retcode": "2"}, {"text": "REFUND", "num_key": "3", "retcode": "3"}, {"text": "REPRINT", "num_key": "4", "retcode": "4"}, {"text": "SETTINGS", "num_key": "5", "retcode": "5"})>)

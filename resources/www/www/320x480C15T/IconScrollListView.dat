@@ -1,0 +1,7 @@
+[value]
+img_path=../../
+header_title=Header Title
+body_header=Body Title
+bttn_prev_page_enability=enabled
+bttn_next_page_enability=enabled
+select_items=(<({"text": "GOLD", "num_key": "1", "retcode": "1", "icon":"visa"}, {"text": "PLATINUM", "num_key": "2", "retcode": "2", "icon":"visa"}, {"text": "DEBIT", "num_key": "3", "retcode": "3", "icon":"visa"}, {"text": "MOTIVA", "num_key": "4", "retcode": "4", "icon":"visa"}, {"text": "DEBIT", "num_key": "5", "retcode": "5", "icon":"visa"})>)

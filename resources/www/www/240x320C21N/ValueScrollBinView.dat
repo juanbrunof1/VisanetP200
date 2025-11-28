@@ -1,0 +1,8 @@
+[value]
+img_path=../../
+header_title=ADMINISTRACION
+body_title=Body Header
+body_message=Body Message
+bttn_prev_page_enability=enabled
+bttn_next_page_enability=enabled
+select_items=(<({"num_key":"1", "value":"222100" , "value2":"272099", "value3": "MASTERCARD","retcode":"1"}, {"num_key":"2", "value":"400000" , "value2":"499999", "value3": "VISA","retcode":"2"},{"num_key":"3", "value":"510000" , "value2":"559999", "value3": "MASTERCARD","retcode":"3"},{"num_key":"4", "value":"000000" , "value2":"999999", "value3": "OTRO","retcode":"4"})>)

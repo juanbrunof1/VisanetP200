@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <!--HEADER-->
+        <div class="header_title <?var icon ?>"><?var header_title?></div>
+
+       <!--CONTENT-->
+        <div class="content_alert">
+            <div class="alert">
+                <center>
+                    <img src="Images/alert_<?var icon?>.png" height="60px" alt="" />
+                </center>
+                 <table cellpadding="0" cellspacing="0"
+                    border="0"
+                    class="body_text_wrapper">
+                    <tr>
+                        <td>
+                            <div class="body_header"><?var body_header ?></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="body_message"><?var body_message ?></div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <!--HIDDEN BUTTONS-->
+        <input type="idletimeout" value="1000ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">
+        <button accesskey="&#27;" style="visibility: hidden;" action="return <?var ret_code_cancel ?>"></button>
+    </body>
+</html>

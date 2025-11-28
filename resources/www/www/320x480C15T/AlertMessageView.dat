@@ -1,0 +1,10 @@
+[value]
+img_path=../../
+icon=yes_no
+header_title=Venta
+body_header=Tiempo de Captura Excedido
+body_message=
+negative_or_positive=positive
+negative_or_positive_text=Ok
+bttn_right_style=blue
+bttn_right_text=Ok

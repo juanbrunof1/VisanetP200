@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <body> 
+		<!--HEADER-->
+        <div class="header_title" ><?var header_title?></div>  
+        
+		<!--LEDS-->
+		<div class="content_led_card">
+			<div class="ctls_card_table_<?var ctls_enability ?>">
+				<table cellpadding="0"
+								   cellspacing="0"
+								   border="0"
+								   align="center"
+								   class="leds">
+					<tr>
+						<td>
+							<div class="body_header"><?var body_header ?></div>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	
+        <!--CONTENT-->
+        <div class="purchase_card">       
+            <!--<div class="purchase_wrapper">-->
+				<?foreach items ||  		
+						(div class="list_td_div id[id]")    
+							(div class="list_td_name")[name](/div)											   	
+							(div class="list_td_price")[price](/div)
+							(div class="list_td_description")[description](/div)									
+						(/div)
+						   
+				  | ?> 	
+				<div class="list_total_div">                  
+					<div class="list_total"><?var total?> </div> 			 
+					<div class="list_total_value"><?var list_total_value?></div>							 
+				</div>
+			<!--	
+                <table cellpadding="0" cellspacing="0" 
+                    border="1"
+                    class="card_text_wrapper">
+                    <tr>
+						<td>
+							<div class="table_div" id="table_div_id" name="table_div_name">                                           
+									<?foreach items ||  		
+										(div class="list_td_div id[id]")    
+											(div class="list_td_name")[name](/div)											   	
+											(div class="list_td_price")[price](/div)
+											(div class="list_td_description")[description](/div)									
+										(/div)
+										   
+								  | ?>                           
+							</div>  
+						</td>
+                    </tr>
+					<tr>
+                        <td style="border-top:3px solid #C8C8C9;width: 100%;">
+							 <!--Botton list result
+						 <div class="list_total_div">                  
+							 <div class="list_total"><?var total?> </div> 			 
+							 <div class="list_total_value"><?var list_total_value?></div>							 
+						 </div>     
+						</td>
+                    </tr>
+                </table>
+            -->
+            <!--</div>-->
+        </div>  
+		<button accesskey='&#129;' action='call document.up()' style='visibility:hidden'></button>
+		<button accesskey='&#132;' action='call document.down()' style='visibility:hidden'></button>
+		<button accesskey='&#130;' action='call document.left()' style='visibility:hidden'></button>
+		<button accesskey='&#131;' action='call document.right()' style='visibility:hidden'></button>		
+    </body>
+</html>

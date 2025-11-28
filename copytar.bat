@@ -1,0 +1,1 @@
+copy C:\VDE\workspace\adc-lac-corebasedapps-visanet-mx\bundle\VOS2\*.tar %1

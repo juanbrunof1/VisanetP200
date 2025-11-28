@@ -1,0 +1,14 @@
+# Default ASL startup script for GID1
+# NOTE: *DEBUG=1 must be set at startup for echo to work
+
+echo "executing startup script for GID1" # starting log message
+
+run "I:1/syslog.out"           # launch syslog
+run "I:1/comdaemon.vsa"        # launch communication daemon
+export GUI_DISPLAY=VFIGUIPIPE   # set environment variable for next run
+run "I:1/guiprtserver.out"     # launch gui server
+unset GUI_DISPLAY               # unset GUI_DISPLAY
+run "I:1/scapp.out"             # sec server
+run "F:1/refapp.vsa"            # refapp
+
+echo "startup script finished"  # a final log message 

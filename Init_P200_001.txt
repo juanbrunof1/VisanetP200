@@ -1,0 +1,653 @@
+
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/main.cpp:152) --main-- LOGAPI_INIT
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/main.cpp:156) --main-- myadkapp
+DBGLOG <PID 15392>: Found liblog (/home/sys13/lib/liblog.so.2), version: 2.17.8-29.
+DBGLOG <PID 15392>: LogAPI_Init2("GUICL") returned 0x17f5548, liblog initialization for GUICL successful.
+DBGLOG <PID 15392>: LogAPI_Init2("PRTCL") returned 0x17f5598, liblog initialization for PRTCL successful.
+DBGLOG <PID 15392>: Found liblog (/home/sys13/lib/liblog.so.2), version: 2.17.8-29.
+DBGLOG <PID 15392>: LogAPI_Init2("IPC") returned 0x17f5ca0, liblog initialization for IPC successful.
+DBGLOG <PID 15392>: LogAPI_Init2("NFY") returned 0x17f5858, liblog initialization for NFY successful.
+DBGLOG <PID 15392>: LogAPI_Init2("NFYCL") returned 0x17f5cf0, liblog initialization for NFYCL successful.
+<70>Jun 3 02:11:20 - visanet[15392]: (SRC/Comms/CCPManager.cpp:22) Start CCPManager
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/main.cpp:161) --main--
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/main.cpp:167) --main--
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/main.cpp:191) --main--
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/main.cpp:206) --main-- onCreate
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/Application/Application.cpp:90) Application::onCreate()
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/main.cpp:208) --main-- onCreate
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/Application/Application.cpp:123) --onStart-- showSB[0]
+<71>Jun 3 02:11:20 - visanet[15392]: (SRC/Application/Application.cpp:137) --onStart-- Initializing IPC...
+IPC thread started
+Init IPC server
+Can't start notification server:-3
+vats_lib/src/atslib.cpp|L:00269| VATS Lib: VatsClientInit: already initialized
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+vats_handler/src/ats_hdlr.cpp|L:03212| VATS Handler: HandleTerminalEventSpec: event=6 AppIdx=0 'GUI_APP'
+vats_handler/src/ats_hdlr.cpp|L:03212| VATS Handler: HandleTerminalEventSpec: event=9 AppIdx=0 'GUI_APP'
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+vats_handler/src/ats_hdlr.cpp|L:03342| VATS Handler: HandleTerminalEventIpc: AtsIpcReadMsg: FAILED: res=3 AppTableIdx=0
+vats_handler/src/ats_hdlr.cpp|L:00889| VATS Handler: DeregisterApplicationIpc: idx=0 size()=1
+vats_handler/src/ats_hdlr.cpp|L:00896| VATS Handler: DeregisterApplicationIpc:   ! ! !   W A R N I N G    ! ! !
+vats_handler/src/ats_hdlr.cpp|L:00897| VATS Handler: DeregisterApplicationIpc: idx=0 ptId=15385 'GUI_APP' size=1
+<71>Jun 3 02:11:21 - visanet[15392]: (SRC/Application/Application.cpp:150) --onStart-- Initializing COMMS...
+vats_lib/src/atslib.cpp|L:00599| VATS Lib: VatsClientRegister 18.02.2019: pcAppName='COM_APP1' iRegEvents=512.
+vats_lib/src/atslib.cpp|L:00619| VATS Lib: VatsClientRegister: appname='COM_APP1' CONNECTED: IPC=0x017F7628, taskIdLocal=15392.
+vats_common/src/atspipe.cpp|L:00043| AtsIpcWriteMsg: r=0x017F7628 event=4 datalen=44.
+vats_lib/src/atslib.cpp|L:00269| VATS Lib: VatsClientInit: already initialized
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+vats_handler/src/ats_hdlr.cpp|L:00836| VATS Handler: RegisterApplicationIpc: AtsIpcReadMsg: res=0 appIpc=235462104 event=4.
+vats_handler/src/ats_hdlr.cpp|L:00873| VATS Handler: RegisterApplicationIpc: DONE: ptId=15392 'COM_APP1' mask=0x00000200.
+vats_common/src/atspipe.cpp|L:00104| AtsIpcReadMsg: OKAY: event=4 len=44 buf[0]=0.
+vats_common/src/atspipe.cpp|L:00043| AtsIpcWriteMsg: r=0x017F7628 event=6 datalen=32.
+vats_lib/src/atslib.cpp|L:00674| VATS Lib: VatsClientRegister: appname='COM_APP1' DONE.
+<71>Jun 3 02:11:23 - visanet[15392]: (SRC/Comms/CommWrapper.cpp:78) JE- com_Init = OK
+vats_handler/src/ats_hdlr.cpp|L:03212| VATS Handler: HandleTerminalEventSpec: event=6 AppIdx=0 'COM_APP1'
+<71>Jun 3 02:11:24 - visanet[15392]: (SRC/Application/Application.cpp:166) --onStart-- Initializing SEC...
+<71>Jun 3 02:11:24 - visanet[15392]: (SRC/Security/SecurityManager.cpp:32) --SecurityManager-- initialize 
+<71>Jun 3 02:11:24 - visanet[15392]: (src/services/c_security/libseccmd.cpp:210) SCAPP_API: Create pipe with name </tmp/scdata710>
+<71>Jun 3 02:11:24 - visanet[15392]: (src/services/c_security/libseccmd.cpp:221) SCAPP_API: Connect to /tmp/scdata710 failed. Maybe the service is not running
+<71>Jun 3 02:11:24 - visanet[15392]: (src/services/c_security/libseccmd.cpp:224) SCAPP_API: launch scapp
+<71>Jun 3 02:11:24 - visanet[15392]: (src/services/c_security/libseccmd.cpp:312) fork() delivers pid=15440
+<71>Jun 3 02:11:24 - visanet[15392]: (src/services/c_security/libseccmd.cpp:320) SCAPP_API: !!!!!!!!!!!!!!!! /tmp/scdata710 Connect failed !!!!!!!!!!!!!!!! try count 30
+DBGLOG <PID 15440>: Found liblog (/home/sys13/lib/liblog.so.2), version: 2.17.8-29.
+DBGLOG <PID 15440>: LogAPI_Init2("IPC") returned 0xaea00608, liblog initialization for IPC successful.
+DBGLOG <PID 15440>: LogAPI_Init2("NFY") returned 0xaea006f0, liblog initialization for NFY successful.
+DBGLOG <PID 15440>: LogAPI_Init2("NFYCL") returned 0xaea00740, liblog initialization for NFYCL successful.
+vats_lib/src/atslib.cpp|L:00269| VATS Lib: VatsClientInit: already initialized
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+<71>Jun 3 02:11:25 - visanet[15392]: (SRC/Security/SecurityManager.cpp:35) --SecurityManager-- initialize - Sec_Init[0]
+<71>Jun 3 02:11:25 - visanet[15392]: (src/services/c_security/libseccmd.cpp:2526) SCAPP_API: Sec_GetVersions: API version:API:1.7.11-153;
+<71>Jun 3 02:11:25 - visanet[15392]: (src/services/c_security/libseccmd.cpp:2414) SCAPP_API: Sending request to SCAPP - Get version info of security component
+<69>Jun 3 02:11:25 - visanet[15392]: (src/lib/libipcpacket/src/IPCPacket.cpp:357) timeout = 30000
+<69>Jun 3 02:11:25 - visanet[15392]: (src/services/c_security/libseccmd.cpp:2432) SCAPP_API: SCAPP_API: Get Service Version - TagSVCVersion: 1.7.11-153
+<71>Jun 3 02:11:25 - visanet[15392]: (src/services/c_security/libseccmd.cpp:2532) SCAPP_API: GetSvcVersion returns 0, err code 0 - output:1.7.11-153
+<71>Jun 3 02:11:25 - visanet[15392]: (src/services/c_security/libseccmd.cpp:2465) SCAPP_API: Sending request to SCAPP - Get hostid/VSS file name infos
+<69>Jun 3 02:11:25 - visanet[15392]: (src/lib/libipcpacket/src/IPCPacket.cpp:357) timeout = 30000
+<71>Jun 3 02:11:25 - visanet[15392]: (src/services/c_security/libseccmd.cpp:2483) SCAPP_API: Get Versions SC - TagVSSname: HOSTID01:MSK10122.vso;
+<71>Jun 3 02:11:25 - visanet[15392]: (src/services/c_security/libseccmd.cpp:2542) SCAPP_API: GetVSSFileNames returns 0, err code 0 - output:HOSTID01:MSK10122.vso;
+<71>Jun 3 02:11:25 - visanet[15392]: (SRC/Security/SecurityManager.cpp:43) --SecurityManager-- initialize - Sec_GetVersions[0][API:1.7.11-153;SC:1.7.11-153;HOSTID01:MSK10122.vso;][0]
+<71>Jun 3 02:11:25 - visanet[15392]: (SRC/Security/SecurityManager.cpp:53) --SecurityManager-- initialize - return[0]
+<71>Jun 3 02:11:25 - visanet[15392]: (SRC/Application/Application.cpp:170) --onStart-- initialize[0]
+<71>Jun 3 02:11:26 - visanet[15392]: (SRC/Application/Application.cpp:184) --onStart--
+<71>Jun 3 02:11:26 - visanet[15392]: (SRC/Application/Application.cpp:187) --onStart-- Initializing DICT...
+<71>Jun 3 02:11:26 - visanet[15392]: (SRC/Application/Dictionary.cpp:27) ACTIVE LANGUAGE = spanish
+<71>Jun 3 02:11:26 - visanet[15392]: (SRC/Application/Application.cpp:202) --onStart--
+vats_lib/src/atslib.cpp|L:00269| VATS Lib: VatsClientInit: already initialized
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+<71>Jun 3 02:11:27 - visanet[15392]: (SRC/Application/Application.cpp:212) --onStart-- Initializing EMV...
+VATS CT: VatsCtControl: clains=3900
+VATS CT: ADKVATS-254: VatsFetchTagInitData: CT: cInit=1
+VATS CT: VatsReleaseData
+VATS CT: VatsReadConfigOff: OPEN ERROR: fileName=/etc/config/emvvatsoff.conf
+VATS CT: VatsCtControl: VatsClientInit: 23.01.2020
+vats_lib/src/atslib.cpp|L:00599| VATS Lib: VatsClientRegister 18.02.2019: pcAppName='EMV_CT' iRegEvents=128.
+vats_lib/src/atslib.cpp|L:00619| VATS Lib: VatsClientRegister: appname='EMV_CT' CONNECTED: IPC=0x017F8128, taskIdLocal=15392.
+vats_common/src/atspipe.cpp|L:00043| AtsIpcWriteMsg: r=0x017F8128 event=4 datalen=44.
+vats_handler/src/ats_hdlr.cpp|L:00826| VATS Handler: RegisterApplicationIpc: idx=0 ptId=15392 appName='COM_APP1'
+vats_handler/src/ats_hdlr.cpp|L:00836| VATS Handler: RegisterApplicationIpc: AtsIpcReadMsg: res=0 appIpc=235462440 event=4.
+vats_handler/src/ats_hdlr.cpp|L:00873| VATS Handler: RegisterApplicationIpc: DONE: ptId=15392 'EMV_CT' mask=0x00000080.
+vats_common/src/atspipe.cpp|L:00104| AtsIpcReadMsg: OKAY: event=4 len=44 buf[0]=0.
+vats_common/src/atspipe.cpp|L:00043| AtsIpcWriteMsg: r=0x017F8128 event=6 datalen=32.
+vats_lib/src/atslib.cpp|L:00674| VATS Lib: VatsClientRegister: appname='EMV_CT' DONE.
+VATS CT: VatsCtControl: VatsClientInit: ret=0
+VATS CT: VatsReadConfig: ERROR: fileName=./emv_vats.conf
+
+SCR Driver Version = 01.30 01/2020
+
+Voyager Driver Version = 01.0c 10/2019
+
+AIF-VoyCt: IFM_Open Reader ID = 51070001
+
+
+SCR Driver Version = 01.30 01/2020
+
+Voyager Driver Version = 01.0c 10/2019
+
+AIF-VoyCt: IFM_Open Reader ID = 51070002
+
+
+SCR Driver Version = 01.30 01/2020
+
+Voyager Driver Version = 01.0c 10/2019
+
+AIF-VoyCt: IFM_Open Reader ID = 51070003
+
+
+SCR Driver Version = 01.30 01/2020
+
+Voyager Driver Version = 01.0c 10/2019
+
+AIF-VoyCt: IFM_Open Reader ID = 51070004
+
+
+SCR Driver Version = 01.30 01/2020
+
+Voyager Driver Version = 01.0c 10/2019
+
+AIF-VoyCt: IFM_Open Reader ID = 51070005
+
+
+
+CR-ABS Reader Info Slot 1
+Reader ID:         51070001
+Vendor Name:       VeriFone Inc.
+Vendor Version:    VoyLib 01.0C 0000
+Firmware Name:     V200c CTLS
+EMV Version:       IFM18-EMV4.3_A00, SW_A00, HW_A00
+OS Driver Version: 01.30 01/2020
+
+
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+VATS CT: VatsCtControl: clains=9200
+<71>Jun 3 02:11:27 - visanet[15392]: (SRC/Application/Application.cpp:216) emvManager.init() = 0
+vats_handler/src/ats_hdlr.cpp|L:03212| VATS Handler: HandleTerminalEventSpec: event=6 AppIdx=1 'EMV_CT'
+<71>Jun 3 02:11:28 - visanet[15392]: (SRC/Application/Application.cpp:227) --onStart-- Initializing CTLS...
+VATS CTLS: VatsCtlsControl: 27.01.2020: VatsStart=0 VatsCbActive=0 VatsDataIdx=0 clains=3900 gDataInLen=17
+VATS CTLS: VatsReadConfigOff: OPEN ERROR: fileName=/etc/config/emvva[ 9105.343214] np512 open 867DC663 0000
+tsoff.conf
+VATS CTLS: ADKVATS-254: VatsFetchTagInitData: CTLS: cInit=1
+VATS CTLS: VatsReleaseData
+VATS CTLS: [ 9105.356088] np512 Chip ID: 82
+VatsCtlsControl: VatsClientInit: 27.01.2020
+vat[ 9105.363833] np512   INIT (count: 1)
+s_lib/src/atslib.cpp|L:00599| VATS Lib: VatsClientRegister 18.02.2019: pcAppName='EMV_CTLS' iRegEvents=256.
+vats_handler/src/ats_hdlr.cpp|L:00826| VATS Handler: RegisterApplicationIpc: idx=0 ptId=15392 appName='COM_APP1'
+vats_handler/src/ats_hdlr.cpp|L:00826| VATS Handler: RegisterApplicationIpc: idx=1 ptId=15392 appName='EMV_CT'
+vats_lib/src/atslib.cpp|L:00619| VATS Lib: VatsClientRegister: appname='EMV_CTLS' CONNECTED: IPC=0x017F8620, taskIdLocal=15392.
+vats_common/src/atspipe.cpp|L:00043| AtsIpcWriteMsg: r=0x017F8620 event=4 datalen=44.
+vats_handler/src/ats_hdlr.cpp|L:00836| VATS Handler: RegisterApplicationIpc: AtsIpcReadMsg: res=0 appIpc=235462656 event=4.
+vats_handler/src/ats_hdlr.cpp|L:00873| VATS Handler: RegisterApplicationIpc: DONE: ptId=15392 'EMV_CTLS' mask=0x00000100.
+vats_common/src/atspipe.cpp|L:00104| AtsIpcReadMsg: OKAY: event=4 len=44 buf[0]=0.
+vats_common/src/atspipe.cpp|L:00043| AtsIpcWriteMsg: r=0x017F8620 event=6 datalen=32.
+vats_lib/src/atslib.cpp|L:00674| VATS Lib: VatsClientRegister: appname='EMV_CTLS' DONE.
+VATS CTLS: VatsCtlsControl: VatsClientInit: ret=0
+VATS CTLS: VatsReadConfig: fileName=./emv_vats.conf
+DBGemv01002024   
+DBGctl01002024 Mar 24 2020 05:04:24 
+pn512 device: major = 193 minor = 3
+Driver PCD Name = AR02C
+DBGcfg01002024 Mar 24 2020 05:04:27 
+[CF][Model   ][V200C]
+[CF][CFGPATH ][/etc/config/ctls/AR02C_0100.conf]
+[08][Chk     ][18][19][27][28][29][26][Tables  ][ID:F2000A00-Default]
+[01][D0C602F3][f5][2c][f4][0f][00][72][F2000A00]
+[02][27FAF39F][f5][2c][f3][0f][07][72][F2000B00]
+[04][041FBE14][f5][4c][c4][0f][07][72][F2000F20]
+[08][041FBE14][f5][4c][c4][0f][07][72][F2000F40]
+[CT][13BE350C][744FD3DD][/usr/local/lib/libCTLSEMV.so.1.0]
+[CT][9F74E778][F4B43E14][pn512.ko]
+
+[ID][7BF62318][AR02C_01.00-R02_01.00][AR0C_01.00]
+[CT][13BE350C][744FD3DD][/usr/local/lib/libCTLSEMV.so.1.0]
+[CT][9F74E778][F4B43E14][pn512.ko]
+[CT][9F74E778][F4B43E14][pn512.ko]
+
+
+CR-ABS Reader Info Slot 0
+Reader ID:         F0F0
+Vendor Name:       Verifone
+Vendor Version:    Vertex EMV Abstaction 1.2
+Firmware Name:     VERTEX CTLS
+EMV Version:       AR02C_01.00-R02_01.00,AR0C_01.00
+OS Driver Version: /dev/np512 01.00.27
+
+
+CR-ABS Reader Info Slot 1
+Reader ID:         51070001
+Vendor Name:       VeriFone Inc.
+Vendor Version:    VoyLib 01.0C 0000
+Firmware Name:     V200c CTLS
+EMV Version:       IFM18-EMV4.3_A00, SW_A00, HW_A00
+OS Driver Version: 01.30 01/2020
+
+
+[CT][13BE350C][744FD3DD][/usr/local/lib/libCTLSEMV.so.1.0]
+[CT][9F74E778][F4B43E14][pn512.ko]
+vats_lib/src/atslib.cpp|L:00269| VATS Lib: VatsClientInit: already initialized
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+<71>Jun 3 02:11:29 - visanet[15392]: (SRC/EMV/EMVCtlsManager.cpp:60) FLAGS RESULT: 13172551790731722752
+VATS CTLS: VatsCtlsControl: 27.01.2020: VatsStart=0 VatsCbActive=0 VatsDataIdx=0 clains=4305 gDataInLen=56
+VATS CTLS: VatsCtlsControl: execute as normal
+<71>Jun 3 02:11:29 - visanet[15392]: (SRC/EMV/EMVCtlsManager.cpp:71) 
+----------Init EMV CTLS Leds 0x00
+VATS CTLS: VatsCtlsControl: 27.01.2020: VatsStart=0 VatsCbActive=0 VatsDataIdx=0 clains=4304 gDataInLen=10
+VATS CTLS: VatsCtlsControl: execute as normal
+VATS CTLS: VatsCtlsControl: 27.01.2020: VatsStart=0 VatsCbActive=0 VatsDataIdx=0 clains=3901 gDataInLen=4
+VATS CTLS: VatsCtlsControl: execute as normal
+VATS CTLS: VatsCtlsControl: 27.01.2020: VatsStart=0 VatsCbActive=0 VatsDataIdx=0 clains=3901 gDataInLen=107
+VATS CTLS: VatsCtlsControl: execute as normal
+VATS CTLS: VatsCtlsControl: 27.01.2020: VatsStart=0 VatsCbActive=0 VatsDataIdx=0 clains=3904 gDataInLen=14
+VATS CTLS: VatsCtlsControl: execute as normal
+<71>Jun 3 02:11:29 - visanet[15392]: (SRC/EMV/EMVCtlsManager.cpp:78) CTLS APPLY APPS = 0
+vats_handler/src/ats_hdlr.cpp|L:03212| VATS Handler: HandleTerminalEventSpec: event=6 AppIdx=2 'EMV_CTLS'
+<71>Jun 3 02:11:30 - visanet[15392]: (SRC/Application/Application.cpp:256) --onStart-- Context
+<71>Jun 3 02:11:30 - visanet[15392]: (SRC/Application/Application.cpp:272) --onStart-- 
+vats_lib/src/atslib.cpp|L:00269| VATS Lib: VatsClientInit: already initialized
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+<71>Jun 3 02:11:32 - visanet[15392]: (SRC/Application/Application.cpp:284) --onStart-- [CORE: 1.4.0]
+<71>Jun 3 02:11:32 - visanet[15392]: (SRC/Application/Application.cpp:292) --onStart-- END
+<71>Jun 3 02:11:32 - visanet[15392]: (SRC/main.cpp:210) --main--
+vats_lib/src/atslib.cpp|L:00269| VATS Lib: VatsClientInit: already initialized
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Utils/OpenDir.h:32)     Opening file: /home/usr1/flash/Slider/idle1.gif
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Utils/OpenDir.h:33) for copying here: /home/usr1/flash/Slider/idle.gif
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Utils/OpenDir.h:51) source file error
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Database/Database.cpp:62) SQL statement = update languages set active = 0;
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Database/Database.cpp:68) EXECUTE = 0
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Database/Database.cpp:62) SQL statement = update languages set active = 1 where id='spanish';
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Database/Database.cpp:68) EXECUTE = 0
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/IdleScreen.cpp:48) MEMORY AND CPU USAGE BEGIN	>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/IdleScreen.cpp:49) Total Virtual Memory :	109
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/IdleScreen.cpp:50) Total Physical Memory: 	109
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/IdleScreen.cpp:51) Virtual Memory Used  :	104
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/IdleScreen.cpp:52) Physical Memory Used :	104
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/WorkFlowManager.cpp:56) * * * * * * * * * connectResult = 63 * * * * * * * * * * 
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/VSApplication.cpp:161) EXECUTING WF 1
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Application/Application.cpp:1315)  -- setAppStatusVHQ -- 
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Application/Application.cpp:753) TASK NAME = SetInitialData
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_IT_CTLSLIM = 350
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_IT_CTLSLIMCVM = 200
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_IT_CTLSLIMFLOOR = 0
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_IT_CTLSLIMNOCVM = 0
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_CTLSON = 1
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_ES_CONFI_AMOUN = 0
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_BEEP_VOLUME = 100
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_VIDEO_VOLUME = 0
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_ADMIN_PWD = 12345
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_REBOOT_TIME = 220000
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_ENABLE_VISA_TAG84 = 0
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:57) CF1_ENABLE_MC_TAG84 = 1
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:70) ret_val = 0
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:71) s1length = 8
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:79) sTime = 220000
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:85) sBdTime = 220000
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:87) iBdTime = 220000, iTime = 220000
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:90) TaskSetInitialData --- szLocalTimeReboot [220000]
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:106) CRLO_1 = 222100
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:109) CRHI_1 = 272099
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:112) CRISS_1 = MASTERCARD
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:106) CRLO_1 = 400000
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:109) CRHI_1 = 499999
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:112) CRISS_1 = VISA
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:106) CRLO_1 = 510000
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:109) CRHI_1 = 559999
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:112) CRISS_1 = MASTERCARD
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:106) CRLO_1 = 000000
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:109) CRHI_1 = 999999
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskSetInitialData.cpp:112) CRISS_1 = OTRO
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Application/Application.cpp:753) TASK NAME = ApplyConfigExtra
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskApplyConfigExtra.cpp:36) REBOOT_TIME = [220000], LOCAL_REBOOT_TIME = [220000]
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskApplyConfigExtra.cpp:39) VIDEO = 0  BEEP = 100, REBOOT_TIME = 220000, LOCAL_REBOOT_TIME = 220000
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Application/Application.cpp:753) TASK NAME = InjectTestMK
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskInjectTestMK.cpp:18) resetKeys = 0
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskInjectTestMK.cpp:23) loadMasterKey = 1
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Application/Application.cpp:753) TASK NAME = UpdateMedia
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Tasks/TaskUpdateMedia.cpp:28) idle.gif not found
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/Application/Application.cpp:1315)  -- setAppStatusVHQ -- 
+<71>Jun 3 02:11:33 - visanet[15392]: (SRC/WorkFlowManager.cpp:218) BEEP!
+<71>Jun 3 02:11:34 - visanet[15392]: (SRC/IdleScreen.cpp:53) CPU % 				 :	 19.4
+<71>Jun 3 02:11:34 - visanet[15392]: (SRC/IdleScreen.cpp:54) MEMORY AND CPU USAGE END	<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+<71>Jun 3 02:11:34 - visanet[15392]: (SRC/IdleScreen.cpp:58) THREAD BEGIN	>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<71>Jun 3 02:11:34 - visanet[15392]: (SRC/VSApplication.cpp:161) EXECUTING WF 0
+<71>Jun 3 02:11:34 - visanet[15392]: (SRC/Application/Application.cpp:1315)  -- setAppStatusVHQ -- 
+<71>Jun 3 02:11:34 - visanet[15392]: (SRC/Application/Application.cpp:753) TASK NAME = TaskClearAll
+<71>Jun 3 02:11:34 - visanet[15392]: (SRC/Application/Application.cpp:753) TASK NAME = ClearItemPurchase
+<71>Jun 3 02:11:34 - visanet[15392]: (SRC/IdleScreen.cpp:66) SHOW 		>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<71>Jun 3 02:11:34 - visanet[15392]: (SRC/IdleScreen.cpp:69) RECEIVE 	>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Application/Application.cpp:1315)  -- setAppStatusVHQ -- 
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/WorkFlowManager.cpp:218) BEEP!
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+vats_lib/src/atslib.cpp|L:00269| VATS Lib: VatsClientInit: already initialized
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:35 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:36 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+vats_lib/src/atslib.cpp|L:00269| VATS Lib: VatsClientInit: already initialized
+vats_common/src/atspipe.cpp|L:00080| AtsIpcReadMsg: read_msg():error=0 eof=1.
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:425) Entire profile failed 0: No error
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:67) ***************Cerrando conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/ECRClient.cpp:31) ***************Abriendo conexxion desde el Agente***************
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) PROFILE = <CONNECTION_PROFILE><CONNECTION><TYPE>RAW_SERIAL</TYPE><SERIAL_PORT>USBD</SERIAL_PORT><TIMEOUT>60000</TIMEOUT><BAUDRATE>115200</BAUDRATE><PARITY>none</PARITY><DATABITS>8</DATABITS>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comms/SerialComm.cpp:64) <STOPBITS>1</STOPBITS><FLOWCONTROL>none</FLOWCONTROL></CONNECTION></CONNECTION_PROFILE>
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 1
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:409) Trying new connection
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 2
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:413) Connection failed 63: Connection cable is unplugged
+<71>Jun 3 02:11:37 - visanet[15392]: (SRC/Comm/CommVN.cpp:400) CONN EVT = 3

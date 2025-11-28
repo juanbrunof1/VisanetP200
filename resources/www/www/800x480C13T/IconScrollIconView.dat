@@ -1,0 +1,9 @@
+[value]
+img_path=../../
+header_title=Header Title
+body_title=Footer
+bttn_prev_page_enability=enabled
+bttn_next_page_enability=enabled
+select_items=(<({"kind":"acquirer","text": "Settings", "num_key": "1","enability":""},{"kind":"acquirer","text": "Host", "num_key": "2","enability":""},{"kind":"balance","text": "Ethernet", "num_key": "3","enability":""},{"kind":"balance","text": "Printer", "num_key": "4","enability":"disabled"})>)
+select_items_ext=(<({"kind":"balance","text": "Settings", "num_key": "5","enability":"disabled"},{"kind":"acquirer","text": "Ethernet", "num_key": "6","enability":"disabled"},{"kind":"balance","text": "Settings", "num_key": "5","enability":"disabled"},{"kind":"acquirer","enability":"disabled"})>)
+page_indicators=(<({"indicator": "dot"},{"indicator": "dot_active"})>)

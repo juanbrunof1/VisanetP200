@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <body>          
+		<input type="idletimeout" value="30000ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">	
+        <!-- HEADER H:40px -->
+        <div class="header"><?var header_title ?></div>
+            
+        <!-- CONTENT -->
+        <div class="content">
+                <div class="body_header"><?var body_header ?></div>                               
+                <!--ICON-->
+                <center class="alert_icon">
+                    <table cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        align="center"
+                        class="ctls_card_table_enabled"
+                        style="width: 10px;">
+                        <tr>
+                         <?foreach select_card_technology ||
+                             (td align="center" width="33%")
+                                 (div style="padding: 0px 10px;")(img src="Images/[key].png" height="28px" /)(/div)
+                             (/td)
+                         | ?>
+                        </tr>
+                    </table>
+                </center>
+                    
+                <!--TEXT-->
+
+        </div>           
+        
+        <div class="helpers">
+            <table cellpadding="0"
+                cellspacing="0"
+                border="0"
+                style="height: 100%;">
+                <tr>
+                    <!--Negative icon with text. to hide it, please add "display_none" class to "helper_block" class-->
+                    <td valign="top" width="1px">
+                        <div class="helper_block">
+                            <table cellpadding="0"
+                                cellspacing="0"
+                                border="0"
+                                style="height: 100%; width: 100%;">
+                                <tr>
+                                    <td valign="top" align="center"><img src="<?var img_path?>Images/cancel.png"></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </td>                    
+                </tr>
+            </table>
+        </div>
+        
+        <!--Hidden buttons--> 
+        <!-- Cancel -->
+        <button accesskey="&#27;" style="visibility: hidden" action="return <?var ret_code_cancel?>"></button>
+        
+        <!-- Numeric -->        
+        <button accesskey='1' style="visibility: hidden" action="return 1"></button>
+        <button accesskey='2' style="visibility: hidden" action="return 2"></button>
+        <button accesskey='3' style="visibility: hidden" action="return 3"></button>
+        <button accesskey='4' style="visibility: hidden" action="return 4"></button>
+        <button accesskey='5' style="visibility: hidden" action="return 5"></button>
+        <button accesskey='6' style="visibility: hidden" action="return 6"></button>
+        <button accesskey='7' style="visibility: hidden" action="return 7"></button>
+        <button accesskey='8' style="visibility: hidden" action="return 8"></button>
+        <button accesskey='9' style="visibility: hidden" action="return 9"></button>
+        <button accesskey='0' style="visibility: hidden" action="return 10"></button>
+        
+    </body>
+</html>

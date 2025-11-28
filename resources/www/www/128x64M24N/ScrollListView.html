@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <body>          
+        <div class="header <?var header_title_visibility?>"><?var header_title ?></div>
+            
+        <!-- CONTENT -->
+        <div class="content">
+
+            <!--Buttons list-->
+            <?foreach select_items ||
+                (button class="regular_bttn" accesskey="[num_key]" action="return [retcode]")
+                    (table cellpadding="0"
+                       cellspacing="0"
+                       border="0"
+                       style="height: 100%;width: 100%;")
+                    (tr)
+                        (td align="left" valign="middle" width="1px")
+                            (div class="regular_bttn_num")<b>[num_key]</b>(/div)
+                        (/td)
+                        (td align="left" valign="middle")
+                            (div class="regular_bttn_text")[text](/div)
+                        (/td)
+                    (/tr)
+                (/table)
+            (/button)| ?>
+        </div>
+        
+        <!--HELPERS-->
+        <!--To hide all helpers, please add "display_none" class to "helpers" class-->
+        <!--Also please comment <td width="1px;"><div class="helper_line"></div></td> line if needed -->
+        <div class="helpers">
+            <table cellpadding="0"
+                cellspacing="0"
+                border="0"
+                style="height: 100%;">
+                <tr>
+                    <!--Up icon with text. to hide it, please add "display_none" class to "helper_block" class-->
+                    <td valign="top" width="1px">
+                        <div class="helper_block <?var bttn_cancel_enability?>">
+                            <table cellpadding="0"
+                                cellspacing="0"
+                                border="0"
+                                style="height: 100%; width: 100%;">
+                                <tr>
+                                    <td valign="top" align="center"><img src="<?var img_path?>Images/cancel.png"></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </td>
+                    
+                    <!--Up icon with text. to hide it, please add "display_none" class to "helper_block" class-->
+                    <td valign="top" width="1px">
+                        <div class="helper_block <?var bttn_prev_page_enability?>">
+                            <table cellpadding="0"
+                                cellspacing="0"
+                                border="0"
+                                style="height: 100%; width: 100%;">
+                                <tr>
+                                    <td valign="top" align="center"><img src="<?var img_path?>Images/up_active.png"></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </td>
+                    
+                    <!--Down icon with text. to hide it, please add "display_none" class to "helper_block" class-->
+                    <td valign="top" width="1px">
+                        <div class="helper_block <?var bttn_next_page_enability?>">
+                            <table cellpadding="0"
+                                cellspacing="0"
+                                border="0"
+                                style="height: 100%; width: 100%;">
+                                <tr>
+                                    <td valign="top" align="center"><img src="<?var img_path?>Images/down_active.png"></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </td>
+                    
+                    <!--Positive icon with text. to hide it, please add "display_none" class to "helper_block" class-->
+                    <td valign="top" width="1px">
+                    </td>
+                </tr>
+            </table>
+        </div>
+        
+        <!--HIDDEN BUTTONS-->
+		<input type="idletimeout" value="<?var timer_value?>" style="visibility:hidden;" action="return <?var ret_code_timeout?>">	
+		<button style="visibility: hidden;"   accesskey="&#27;" <?var bttn_cancel_enability?> action="return <?var ret_code_cancel?>"></button>		
+		<button style="visibility: hidden;"  accesskey="&#134;" <?var bttn_prev_page_enability?> action="return <?var ret_code_prev?>"></button>
+		<button style="visibility: hidden;"  accesskey="&#136;" <?var bttn_next_page_enability?> action="return <?var ret_code_next?>"></button>
+    </body>
+</html>

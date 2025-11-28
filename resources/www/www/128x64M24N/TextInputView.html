@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <body>          
+        <!-- HEADER H:40px -->
+        <div class="header"><?var header_title?></div>
+            
+        <!-- CONTENT -->
+        <div class="content">                                   
+            <!--TEXT-->
+            <div style="height: 4px;"></div>
+            <div class="body_header"><?var body_header ?></div>
+            <div style="height: 4px;"></div>
+			
+            <!--INPUT-->	
+
+            <input type="<?var input_type ?>" 
+                name="inputfield"
+                size="<?var input_size ?>"
+                maxlength="<?var input_maxlength ?>"
+                allowed_chars="<?var input_allowed_chars ?>"
+                precision="<?var input_precision ?>"
+                mask="<?var input_mask ?>" 
+				accesskey="&#13;"
+				action="return <?var ret_code_enter ?>"
+                autosize
+                nocaret
+                class="big_input" 
+                style="width: 110px; align: center; height: 18px; margin-right: 0px; padding: 0px; font-size: 12px;"
+                placeholder="<?var input_placeholder ?>"
+                value="<?var input_value ?>"
+                prefix="<?var input_prefix ?>" 
+			/>
+        </div>            
+               
+        <!--HELPERS-->
+        <!--To hide all helpers, please add "display_none" class to "helpers" class-->
+        <!--Also please comment <td width="1px;"><div class="helper_line"></div></td> line if needed -->
+        <div class="helpers">
+            <table cellpadding="0"
+                cellspacing="0"
+                border="0"
+                style="height: 100%;">
+                <tr>
+                    <!--Negative icon with text. to hide it, please add "display_none" class to "helper_block" class-->
+                    <td valign="top" width="1px">
+                        <div class="helper_block">
+                            <table cellpadding="0"
+                                cellspacing="0"
+                                border="0"
+                                style="height: 100%; width: 100%;">
+                                <tr>
+                                    <td valign="top" align="left"><img src="<?var img_path?>Images/cancel.png"></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </td>
+		    
+		    <td><div class="helper_block"></div></td>
+		    <td><div class="helper_block"></div></td>
+                    
+                    <!--Positive icon with text. to hide it, please add "display_none" class to "helper_block" class-->
+                    <td valign="top" width="1px">
+                        <div class="helper_block">
+                            <table cellpadding="0"
+                                cellspacing="0"
+                                border="0"
+                                style="height: 100%; width: 100%;">
+                                <tr>
+                                    <td valign="top" align="left"><img src="<?var img_path?>Images/enter.png"></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </td>
+                    
+                </tr>
+            </table>
+        </div>
+        
+        <!--HIDDEN BUTTONS-->
+        <button accesskey="&#27;" style="visibility: hidden;" action="return <?var ret_code_cancel?>"></button>
+        <button accesskey="&#13;" style="visibility: hidden;" action="return <?var ret_code_enter?>"></button>
+		<input type="idletimeout" value="30000ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">        
+    </body>
+</html>

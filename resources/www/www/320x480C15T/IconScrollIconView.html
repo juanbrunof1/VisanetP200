@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <body> 
+        
+        <!--HEADER-->
+        <div class="header_title"><?var header_title?></div>
+        
+		<div class="content_icon_long_ex"><!--START [content]-->
+            <table cellpadding="0" 
+                   cellspacing="0" 
+                   border="0"
+                   class="table_menu_icon"
+				   style="width: 100%;">
+				<!--BUTTONS FIRST ROWS-->
+				<tr>
+				<td rowspan="2" class="with_70">
+					<button class="navigation_bttn_icon" <?var bttn_prev_page_enability?> accesskey="&#138;" action="return <?var ret_code_prev?>">
+						<div class="prev_icon"></div>
+					</button>
+				</td>
+				<?foreach select_items ||
+					(td class="height_210" align="center" )
+						(button class="bttn_menu_icon_long_[enability]" style="padding-bottom: 0px;" accesskey="[num_key]" action="return [retcode]")
+							(table cellpadding="0"
+								   cellspacing="0"
+								   border="1"
+								   class="long_thin_bttn_table_MF"
+								   style="width: 100%;")
+								/*(tr)
+									(td align="right" valign="middle")
+										(div class="bttn_menu_icon_long_circle_[enability]")[num_key](/div)
+									(/td)
+								(/tr)*/
+								/*(tr)
+									(td align="center" valign="middle")
+										(div class="[kind]_icon_long_[enability]")(/div)
+									(/td)
+								(/tr)*/
+								/*(tr)
+									(td align="center" valign="middle")
+										(div class="bttn_menu_icon_long_text_[enability]")[text](/div)
+									(/td)
+								(/tr)*/
+								 (td align="center" valign="middle")
+                                        (div class="icon_menu_icon")
+                                            (div class="icon_[retcode]")(/div)
+                                        (/div)
+                                    (/td)
+								
+							(/table)
+						(/button)
+					(/td)
+				| ?> 
+				<td rowspan="2" class="with_70">
+					<button class="navigation_bttn_icon" accesskey="&#139;" <?var bttn_next_page_enability?> action="return <?var ret_code_next?>">
+						<div class="next_icon"></div>
+					</button>
+				</td>
+                </tr> 
+				<tr>
+				<?foreach select_items_ext ||
+					(td class="height_210" align="center" )
+						(button class="bttn_menu_icon_long_[enability]" style="padding-bottom: 0px;" accesskey="[num_key]" action="return [retcode]")
+							(table cellpadding="0"
+								   cellspacing="0"
+								   border="0"
+								   class="long_thin_bttn_table_MF"
+								   style="width: 100%;")
+								(tr)
+									(td align="right" valign="middle")
+										(div class="bttn_menu_icon_long_circle_[enability]")[num_key](/div)
+									(/td)
+								(/tr)
+								(tr)
+									(td align="center" valign="middle")
+										(div class="[kind]_icon_long_[enability]")(/div)
+									(/td)
+								(/tr)
+								(tr)
+									(td align="center" valign="middle")
+										(div class="bttn_menu_icon_long_text_[enability]")[text](/div)
+									(/td)
+								(/tr)
+								
+							(/table)
+						(/button)
+					(/td)
+				| ?> 
+                </tr>
+				<!--NUMBER PAGE INDICATORS LIST-->
+				<tr>
+					<td colspan="6" class="height_40" style="align: center;">
+						<table cellpadding="0" cellspacing="0" border="0" style="margin: auto;" >
+						<tr>
+						<?foreach page_indicators ||
+							(td class="with_30" )
+								(div class="[indicator]")(/div)
+							(/td)
+						| ?>  
+						</tr>
+						</table>
+					</td>
+				</tr>				
+            </table>
+        </div><!--END [content]-->
+		
+        <!--CANCEL ACTION-->
+        <button style="visibility: hidden;"  accesskey="&#27;" <?var bttn_cancel_enability?> action="return <?var ret_code_cancel?>"></button>		       
+        
+    </body>
+</html>

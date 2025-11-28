@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <body>
+		<!-- HEADER H:40px -->
+        <!-- CONTENT -->
+
+        <div class="content_no_sb">
+
+        <table style="width: 100%; height: 100%;"
+            border="0"
+            cellpadding="0"
+            cellspacing="0">
+            <tr>
+                <td class="header"
+                    colspan="2"><?var header_title ?>
+				</td>
+            </tr>
+            <tr>
+                <td valign="middle" align="center" style="width: 24px; padding: 1px 1px">
+                    <img src="Images/<?var icon?>_icon.png" alt="" />
+                </td>
+                <td valign="top" align="center">
+                    <h1 class="h1_b" style="padding: 4px 0px 1px 0px;"><?var body_header ?></h1>
+                    <h1 class="h1_b" style="padding: 1px 0px;"><?var body_message ?></h1>
+                </td>
+            </tr>
+        </table>
+
+        </div>
+
+        <!--HELPERS-->
+        <!--To hide all helpers, please add "display_none" class to "helpers" class-->
+        <!--Also please comment <td width="1px;"><div class="helper_line"></div></td> line if needed -->
+        <div class="helpers">
+            <table cellpadding="0"
+                cellspacing="0"
+                border="0"
+                style="height: 100%;">
+                <tr>
+                    <td valign="top" width="1px">
+                        <div class="helper_block negative_helper_block <?var cancel_enability?>">
+                            <table cellpadding="0" cellspacing="0" border="0" style="height: 100%; width: 100%;">
+                                <tr>
+                                    <td valign="top" align="center"><img src="<?var img_path?>Images/cancel.png"></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </td>
+					<td><div class="helper_block"></div></td>
+					<td><div class="helper_block"></div></td>
+                    <td valign="top" width="1px">
+                        <div class="helper_block positive_helper_block <?var negative_or_positive?>_helper_block">
+                            <table cellpadding="0" cellspacing="0" border="0" style="height: 100%; width: 100%;">
+                                <tr>
+                                    <td valign="top" align="center"><img src="<?var img_path?>Images/enter.png"></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </td>
+
+                </tr>
+            </table>
+        </div>
+
+        <!--HIDDEN BUTTONS-->
+		<input type="idletimeout" value="5000ms" style="visibility:hidden" action="return <?var ret_code_timeout?>">
+        <button accesskey="&#13;" style="visibility: hidden;" action="return <?var ret_code_enter?>"></button>
+		<button accesskey="&#27;" style="visibility: hidden;" action="return <?var ret_code_cancel?>"></button>
+
+    </body>
+</html>

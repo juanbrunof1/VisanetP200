@@ -1,0 +1,11 @@
+[value]
+img_path=../../
+header_title=Venta
+body_header=Confirmar
+body_message=(<({"caption": "Monto","value":"$100.00"},{"caption": "Nro. Trans","value":"00001234"},{"caption": "Nro. Ref","value":"123123"})>)
+icon_title=attention
+bttn_positive=Yes
+bttn_negative=No
+bttn_visibility=hidden
+ret_code_no=20
+ret_code_yes=21

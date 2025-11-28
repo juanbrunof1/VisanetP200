@@ -1,0 +1,11 @@
+[value]
+img_path=../../
+icon=info
+header_title=Venta
+body_header=Mensaje de Informacion
+body_message=
+negative_or_positive=positive
+negative_or_positive_text=Ok
+bttn_right_style=blue
+bttn_right_text=Ok
+bttn_visibility=hidden

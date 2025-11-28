@@ -1,0 +1,45 @@
+<!DOCTYPE html >
+<html>
+    <body>
+		<!--HEADER-->
+        <div class="header_title <?var icon ?>"><?var header_title?></div>
+       
+        <!--CONTENT-->
+        <div class="content_alert">
+            
+            <div class="alert">
+                <center>
+                    <img src="Images/alert_<?var icon?>.png" height="100px" alt="" />
+                </center>
+                
+                <table cellpadding="0" cellspacing="0" 
+                    border="0"
+                    class="body_text_wrapper">
+                    <tr>
+                        <td>
+                            <div style="height: 15px;"></div>
+                            <div class="body_header"><?var body_header ?></div>
+                            <div class="body_message"><?var body_message ?></div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+			           
+        </div>
+		
+			<!--BOTTOM CONTROLS-->
+			<div class="bottom_wrapper">
+			<button class="action_bttn_alert blue center"
+					style="visibility: <?var bttn_visibility?>;"
+					accesskey="&#<?var access_bttn_key ?>;"
+					action="return <?var bttn_negative_or_positive_retcode ?>">
+					<div class="positive_bttn_inner_text">ACEPTAR</div>
+			</button>
+			</div>
+        	  
+        <!--HIDDEN BUTTONS return 13-->
+        <input type="idletimeout" value="<?var view_timeout?>ms" style="visibility:hidden" action="return <?var ret_code_timeout ?>">
+        <button accesskey="&#27;" style="visibility: hidden;" action="return <?var bttn_negative_retcode ?>"></button>
+        <button accesskey="&#13;" style="visibility: hidden;" action="return <?var bttn_positive_retcode ?>"></button>
+    </body>
+</html>

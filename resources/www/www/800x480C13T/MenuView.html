@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<table border='0' cellpadding="0" cellspacing="0" style='height:100%;width:100%'>
+	<tr>
+		<td align="center" style="width:50%;">
+			<iframe sandbox="allow-same-origin allow-scripts allow-popups allow-forms">
+				<video width="100%" height="100%" style=";margin-left:0%;margin-right:0%" autoplay>
+				<!--<source src="../../flash/video.avi"/>-->				
+				Video not supported or video not found.<br>
+				On Mx9 plug in USB device containing video named "video.avi".
+				</video>
+			</iframe> 
+		</td>
+		<td valign="top" align="center" style="width:50%;">  
+		<iframe>
+		<!--HEADER-->
+		<div class="header_title"><?var header_title?></div>
+		<!--BEGIN [content]-->
+        <div class="content_icon">
+            <table cellpadding="0"
+                   cellspacing="0"
+                   border="0"
+                   class="menu_table">
+                <?foreach select_items ||
+                (tr)
+                    (td align="center" valign="middle" class="menu_td")
+                        (button class="menu_bttn" accesskey="[num_key]" action="return [retcode]")
+                            (table cellpadding="0"
+                                   cellspacing="0"
+                                   border="0")
+                                (tr)
+                                    (td align="center" valign="middle")
+                                        (div class="icon_menu_item")
+                                            (div class="icon_[retcode]")(/div)
+                                        (/div)
+                                    (/td)
+                                    (td align="left" valign="middle")
+                                        (div class="long_thin_bttn_div_text_MF")[text](/div)
+                                    (/td)
+                                    (td align="center" valign="middle")
+                                        (img src="Images/numbers/[retcode].png")(/img)
+                                    (/td)
+                                (/tr)
+                            (/table)
+                        (/button)
+                    (/td)
+                (/tr)
+                (tr)
+                    (td align="center" valign="middle" colspan="3")
+                        (div class="helper_line")(/div)
+                    (/td)
+                (/tr)
+                | ?>
+
+
+            </table>
+
+        </div><!--END [content]-->
+
+        <!--BEGIN [button]-->
+        <div class="float button_default button_right">
+            <button>
+                <div class="icon_up"></div>
+            </button>
+        </div>
+        <div class="float button_default button_left">
+            <button>
+                <div class="icon_down"></div>
+            </button>
+        </div>
+        <!--END [button]-->
+		<iframe>
+		</td>
+	</tr>  
+</table>
+</body>
+</html>

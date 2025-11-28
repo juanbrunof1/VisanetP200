@@ -1,0 +1,11 @@
+[value]
+img_path=../../
+icon=info
+header_title=VISANET
+body_header=Texto más largo "electroencefalografista"
+body_message=
+negative_or_positive=positive
+negative_or_positive_text=Ok
+bttn_right_style=blue
+bttn_right_text=Ok
+bttn_visibility=visible

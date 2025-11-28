@@ -1,0 +1,11 @@
+[application]
+name=myadkapp
+id=myadkapp
+version=1.0.0
+headless=n
+statusbar=y
+autolaunch=y
+
+[desktop]
+label=VisaNet
+cmdline=../visanet

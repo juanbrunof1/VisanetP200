@@ -1,0 +1,8 @@
+[value]
+img_path=../../
+header_title=ADMINISTRACION
+body_title=Body Header
+body_message=Body Message
+bttn_prev_page_enability=enabled
+bttn_next_page_enability=enabled
+select_items=(<({"text": "IT_CTLSLIM", "num_key": "1", "value":"350" , "type":"number" }, {"text": "IT_CTLSLIMCVM", "num_key": "2", "value":"200", "type":"integer" }, {"text": "IT_CTLSLIMFLOOR", "num_key": "2", "value":"0", "type":"integer" }, {"text": "CTLSON", "num_key": "2", "value":"1", "type":"integer" },{"text": "ES_CONFI_AMOUN", "num_key": "2", "value":"1", "type":"integer" })>)
